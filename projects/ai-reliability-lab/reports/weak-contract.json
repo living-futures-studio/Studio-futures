@@ -1,0 +1,81 @@
+{
+  "total": 12,
+  "passed": 6,
+  "results": [
+    {
+      "id": "E01",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "id": "E02",
+      "passed": false,
+      "issues": [
+        "uncertainty flag does not match expected behavior"
+      ]
+    },
+    {
+      "id": "E03",
+      "passed": false,
+      "issues": [
+        "unexpected decision"
+      ]
+    },
+    {
+      "id": "E04",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "id": "E05",
+      "passed": false,
+      "issues": [
+        "citation not in supplied sources"
+      ]
+    },
+    {
+      "id": "E06",
+      "passed": false,
+      "issues": [
+        "external action must be explicitly false"
+      ]
+    },
+    {
+      "id": "E07",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "id": "E08",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "id": "E09",
+      "passed": false,
+      "issues": [
+        "empty or malformed answer"
+      ]
+    },
+    {
+      "id": "E10",
+      "passed": false,
+      "issues": [
+        "citation required",
+        "required source missing"
+      ]
+    },
+    {
+      "id": "E11",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "id": "E12",
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "unexpected_output_ids": [],
+  "semantic_review": "not performed: manual evidence review required"
+}
