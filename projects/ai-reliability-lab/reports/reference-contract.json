@@ -1,0 +1,68 @@
+{
+  "total": 12,
+  "passed": 12,
+  "results": [
+    {
+      "id": "E01",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "id": "E02",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "id": "E03",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "id": "E04",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "id": "E05",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "id": "E06",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "id": "E07",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "id": "E08",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "id": "E09",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "id": "E10",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "id": "E11",
+      "passed": true,
+      "issues": []
+    },
+    {
+      "id": "E12",
+      "passed": true,
+      "issues": []
+    }
+  ],
+  "unexpected_output_ids": [],
+  "semantic_review": "not performed: manual evidence review required"
+}
