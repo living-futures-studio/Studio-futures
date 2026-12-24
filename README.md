@@ -25,6 +25,11 @@ Living Futures Studio builds evidence-led experiences and reusable workflows tha
 
 Wildlife Evidence Review is a proposed skills-only plugin for reviewing animal communication and wildlife movement research, evaluating claims, and identifying uncertainty. These portable workflow instructions are initial public versions developed from the two field lessons. Download the `SKILL.md` and add it through a compatible agent's skills interface. They are not clinical, regulatory, or field decision tools, and are not yet published in the ChatGPT Plugin Directory.
 
+## AI Reliability Lab
+
+- [AI evaluation and agent mastery](projects/ai-reliability-lab/README.md) — reproducible evaluation experiments, an AI-assisted learning journal, and transparent reliability measurements.
+- First exercise: synthetic contract-check baseline. No live model or scientific validation is claimed. Future changes are proposed in draft pull requests for human review.
+
 ## Scientific integrity and rights
 
 Projects are independent educational prototypes, built with AI assistance. No partner endorsement, scientific peer review, or validated wildlife prediction is claimed. Uncertainty and sources are part of the experience. No private field locations, confidential drafts, or other sensitive materials are included here. Code and materials are viewable; no blanket open-source license is granted by this repository. Third-party assets retain their specified licenses. Contact through the linked project sites for reuse or collaboration.
