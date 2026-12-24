@@ -1,6 +1,8 @@
 # Living Futures Studio
 
-Independent explorations of AI in service of human life, other species, and the planet. We build evidence-led interactive prototypes and reusable workflows that make complex research and decisions understandable.
+**Independent research, interactive prototypes and AI tools exploring how intelligence can help humans, animals and our planet thrive.**
+
+Living Futures Studio builds evidence-led experiences and reusable workflows that make complex research and decisions understandable.
 
 ## Conservation and animal cognition
 
@@ -16,12 +18,12 @@ Independent explorations of AI in service of human life, other species, and the 
 - [The Review Window](https://the-review-window-rsi.strollingcrumb5.chatgpt.site/) — interactive exploration of AI oversight and public action; fictional scenarios are illustrative, not forecasts or legal advice.
 - [The Measure](https://the-measure-ai.strollingcrumb5.chatgpt.site/) — studies of trust and responsible AI.
 
-## Reusable evidence-review workflows
+## Wildlife Evidence Review — reusable skills
 
 - [Review animal communication evidence](skills/review-animal-communication-evidence/SKILL.md)
 - [Review wildlife movement evidence](skills/review-wildlife-movement-evidence/SKILL.md)
 
-These portable workflow instructions are initial public versions developed from the two field lessons. Download the `SKILL.md` and add it through a compatible agent's skills interface. They are not clinical, regulatory, or field decision tools, and are not yet published in the ChatGPT Plugin Directory.
+Wildlife Evidence Review is a proposed skills-only plugin for reviewing animal communication and wildlife movement research, evaluating claims, and identifying uncertainty. These portable workflow instructions are initial public versions developed from the two field lessons. Download the `SKILL.md` and add it through a compatible agent's skills interface. They are not clinical, regulatory, or field decision tools, and are not yet published in the ChatGPT Plugin Directory.
 
 ## Scientific integrity and rights
 
