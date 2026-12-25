@@ -1,0 +1,23 @@
+:root{color-scheme:light;--ink:#202c28;--muted:#47584f;--paper:#f8f5ec;--white:#fffdf8;--line:#97a49b;--green:#234d3c;--sage:#e2eee3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:clamp(16px,5vw,48px)}
+h1,h2{font-family:Georgia,serif;line-height:1.2;margin:0 0 12px}h1{font-size:clamp(2rem,7vw,3.3rem)}h2{font-size:1.55rem}
+p{margin:0 0 16px}.eyebrow{font-weight:700;color:var(--green)}
+section,aside{padding:24px 0;border-top:1px solid var(--line)}
+.notice,.lens,.next{padding:14px 16px;background:var(--sage);border-left:4px solid var(--green);border-radius:3px}
+.muted{color:var(--muted)}
+.choices,.stage{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+button,input{font:inherit}button{color:var(--green);background:var(--white);border:1px solid var(--green);border-radius:8px;padding:10px 14px;min-height:44px;font-weight:700;cursor:pointer}
+button[aria-pressed=true],.primary{background:var(--green);color:white}
+.choices button{flex:1 1 145px;text-align:left}.choices span{display:block;font-weight:400}
+.stage button{flex:1 1 160px}
+:focus-visible{outline:3px solid #a44216;outline-offset:3px}
+a{color:#204f3c;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+dl{margin:0}dl>div{background:var(--white);padding:14px 16px;margin-bottom:10px;border:1px solid var(--line);border-radius:8px}
+dt{font-weight:700}.label{display:block;color:var(--green);font-size:.88rem;letter-spacing:.015em}dd{margin:6px 0 0}
+fieldset{margin:0 0 16px;padding:0;border:0;min-inline-size:0}legend{padding:0;margin-bottom:12px}
+.option{min-height:44px;display:flex;gap:12px;align-items:flex-start;padding:12px;background:var(--white);border:1px solid var(--line);border-radius:8px;margin-bottom:8px;cursor:pointer}
+.option:focus-within{outline:2px solid var(--green);outline-offset:2px}.option input{flex:none;width:20px;height:20px;margin:3px 0 0;accent-color:var(--green)}
+.feedback{margin-top:12px;min-height:1.6em;font-weight:600}.feedback:not(:empty){border-left:4px solid var(--green);padding:12px;background:var(--sage)}
+.source-list{padding-left:22px}.source-list li{margin-bottom:14px}
