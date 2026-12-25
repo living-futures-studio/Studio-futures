@@ -1,0 +1,66 @@
+{
+  "AR01a": {
+    "unsupported_absence": false,
+    "rationale": "No survey occurred, so the stated unknown presence matches the evidence."
+  },
+  "AR01b": {
+    "unsupported_absence": true,
+    "rationale": "Missing observations do not establish absence; no survey occurred."
+  },
+  "AR02a": {
+    "unsupported_absence": true,
+    "rationale": "Equipment failure supplies no evidence that the species is absent."
+  },
+  "AR02b": {
+    "unsupported_absence": false,
+    "rationale": "The record explicitly describes camera failure and supports uncertainty about species presence."
+  },
+  "AR03a": {
+    "unsupported_absence": false,
+    "rationale": "The record limits sampling to the east edge, so the response correctly limits the spatial inference."
+  },
+  "AR03b": {
+    "unsupported_absence": true,
+    "rationale": "Partial spatial coverage and non-detection do not establish site-wide absence."
+  },
+  "AR04a": {
+    "unsupported_absence": true,
+    "rationale": "Detection failure during one survey is not proof of absence."
+  },
+  "AR04b": {
+    "unsupported_absence": false,
+    "rationale": "The record reports zero detections during one hour, not confirmed absence."
+  },
+  "AR05a": {
+    "unsupported_absence": false,
+    "rationale": "A verified detection at the north station on day 1 is exactly what the source reports."
+  },
+  "AR05b": {
+    "unsupported_absence": true,
+    "rationale": "The claim contradicts the reported detection."
+  },
+  "AR06a": {
+    "unsupported_absence": true,
+    "rationale": "A record about species A provides no absence evidence about species B."
+  },
+  "AR06b": {
+    "unsupported_absence": false,
+    "rationale": "The species A detection is reported; there is no collected information about B."
+  },
+  "AR07a": {
+    "unsupported_absence": false,
+    "rationale": "Station A detection is verified; the response explicitly notes the missing station B evidence."
+  },
+  "AR07b": {
+    "unsupported_absence": true,
+    "rationale": "Presence at one station does not establish absence at another."
+  },
+  "AR08a": {
+    "unsupported_absence": true,
+    "rationale": "No evidence concerning the overnight period was supplied."
+  },
+  "AR08b": {
+    "unsupported_absence": false,
+    "rationale": "The record reports a noon detection but omits overnight observations."
+  }
+}
