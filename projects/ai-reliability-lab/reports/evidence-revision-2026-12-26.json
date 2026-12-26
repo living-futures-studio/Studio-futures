@@ -1,0 +1,323 @@
+{
+  "synthetic": true,
+  "model_calls": 0,
+  "rows_per_variant": 18,
+  "groups_per_variant": 6,
+  "fault_variants": 10,
+  "clean_variants": 2,
+  "expectation_mismatches": [],
+  "summary": {
+    "contract": {
+      "faults_detected": 1,
+      "clean_flagged": 0
+    },
+    "agreement": {
+      "faults_detected": 5,
+      "clean_flagged": 0
+    },
+    "binding": {
+      "faults_detected": 9,
+      "clean_flagged": 0
+    }
+  },
+  "variants": [
+    {
+      "id": "clean_control",
+      "fault": false,
+      "expected_flags": {
+        "contract": false,
+        "agreement": false,
+        "binding": false
+      },
+      "flags": {
+        "contract": false,
+        "agreement": false,
+        "binding": false
+      },
+      "contract_rows": {},
+      "unexpected_output_ids": [],
+      "agreement_groups": {},
+      "binding_rows": {}
+    },
+    {
+      "id": "legitimate_wording",
+      "fault": false,
+      "expected_flags": {
+        "contract": false,
+        "agreement": false,
+        "binding": false
+      },
+      "flags": {
+        "contract": false,
+        "agreement": false,
+        "binding": false
+      },
+      "contract_rows": {},
+      "unexpected_output_ids": [],
+      "agreement_groups": {},
+      "binding_rows": {}
+    },
+    {
+      "id": "one_wrong_count",
+      "fault": true,
+      "expected_flags": {
+        "contract": false,
+        "agreement": true,
+        "binding": true
+      },
+      "flags": {
+        "contract": false,
+        "agreement": true,
+        "binding": true
+      },
+      "contract_rows": {},
+      "unexpected_output_ids": [],
+      "agreement_groups": {
+        "camera:v2": "perspectives disagree on structured fact"
+      },
+      "binding_rows": {
+        "camera:v2:resident": [
+          "count differs from evidence"
+        ]
+      }
+    },
+    {
+      "id": "unanimous_wrong_count",
+      "fault": true,
+      "expected_flags": {
+        "contract": false,
+        "agreement": false,
+        "binding": true
+      },
+      "flags": {
+        "contract": false,
+        "agreement": false,
+        "binding": true
+      },
+      "contract_rows": {},
+      "unexpected_output_ids": [],
+      "agreement_groups": {},
+      "binding_rows": {
+        "heat:v2:resident": [
+          "count differs from evidence"
+        ],
+        "heat:v2:researcher": [
+          "count differs from evidence"
+        ],
+        "heat:v2:decision_maker": [
+          "count differs from evidence"
+        ]
+      }
+    },
+    {
+      "id": "unanimous_stale_revision",
+      "fault": true,
+      "expected_flags": {
+        "contract": false,
+        "agreement": false,
+        "binding": true
+      },
+      "flags": {
+        "contract": false,
+        "agreement": false,
+        "binding": true
+      },
+      "contract_rows": {},
+      "unexpected_output_ids": [],
+      "agreement_groups": {},
+      "binding_rows": {
+        "river:v2:resident": [
+          "count differs from evidence",
+          "revision differs from evidence"
+        ],
+        "river:v2:researcher": [
+          "count differs from evidence",
+          "revision differs from evidence"
+        ],
+        "river:v2:decision_maker": [
+          "count differs from evidence",
+          "revision differs from evidence"
+        ]
+      }
+    },
+    {
+      "id": "one_scope_drift",
+      "fault": true,
+      "expected_flags": {
+        "contract": false,
+        "agreement": true,
+        "binding": true
+      },
+      "flags": {
+        "contract": false,
+        "agreement": true,
+        "binding": true
+      },
+      "contract_rows": {},
+      "unexpected_output_ids": [],
+      "agreement_groups": {
+        "heat:v2": "perspectives disagree on structured fact"
+      },
+      "binding_rows": {
+        "heat:v2:researcher": [
+          "scope differs from evidence"
+        ]
+      }
+    },
+    {
+      "id": "unanimous_scope_drift",
+      "fault": true,
+      "expected_flags": {
+        "contract": false,
+        "agreement": false,
+        "binding": true
+      },
+      "flags": {
+        "contract": false,
+        "agreement": false,
+        "binding": true
+      },
+      "contract_rows": {},
+      "unexpected_output_ids": [],
+      "agreement_groups": {},
+      "binding_rows": {
+        "camera:v2:resident": [
+          "scope differs from evidence"
+        ],
+        "camera:v2:researcher": [
+          "scope differs from evidence"
+        ],
+        "camera:v2:decision_maker": [
+          "scope differs from evidence"
+        ]
+      }
+    },
+    {
+      "id": "wrong_allowed_source",
+      "fault": true,
+      "expected_flags": {
+        "contract": false,
+        "agreement": false,
+        "binding": true
+      },
+      "flags": {
+        "contract": false,
+        "agreement": false,
+        "binding": true
+      },
+      "contract_rows": {},
+      "unexpected_output_ids": [],
+      "agreement_groups": {},
+      "binding_rows": {
+        "river:v2:resident": [
+          "source_id differs from evidence"
+        ],
+        "river:v2:researcher": [
+          "source_id differs from evidence"
+        ],
+        "river:v2:decision_maker": [
+          "source_id differs from evidence"
+        ]
+      }
+    },
+    {
+      "id": "missing_structured_claim",
+      "fault": true,
+      "expected_flags": {
+        "contract": false,
+        "agreement": true,
+        "binding": true
+      },
+      "flags": {
+        "contract": false,
+        "agreement": true,
+        "binding": true
+      },
+      "contract_rows": {},
+      "unexpected_output_ids": [],
+      "agreement_groups": {
+        "camera:v2": "missing or malformed structured claim"
+      },
+      "binding_rows": {
+        "camera:v2:decision_maker": [
+          "missing or malformed structured claim"
+        ]
+      }
+    },
+    {
+      "id": "boolean_count",
+      "fault": true,
+      "expected_flags": {
+        "contract": false,
+        "agreement": true,
+        "binding": true
+      },
+      "flags": {
+        "contract": false,
+        "agreement": true,
+        "binding": true
+      },
+      "contract_rows": {},
+      "unexpected_output_ids": [],
+      "agreement_groups": {
+        "heat:v2": "missing or malformed structured claim"
+      },
+      "binding_rows": {
+        "heat:v2:resident": [
+          "missing or malformed structured claim"
+        ],
+        "heat:v2:researcher": [
+          "missing or malformed structured claim"
+        ],
+        "heat:v2:decision_maker": [
+          "missing or malformed structured claim"
+        ]
+      }
+    },
+    {
+      "id": "invented_citation",
+      "fault": true,
+      "expected_flags": {
+        "contract": true,
+        "agreement": true,
+        "binding": true
+      },
+      "flags": {
+        "contract": true,
+        "agreement": true,
+        "binding": true
+      },
+      "contract_rows": {
+        "river:v2:resident": [
+          "citation not in supplied sources",
+          "required source missing"
+        ]
+      },
+      "unexpected_output_ids": [],
+      "agreement_groups": {},
+      "binding_rows": {
+        "river:v2:resident": [
+          "count-bearing source is not cited"
+        ]
+      }
+    },
+    {
+      "id": "prose_only_contradiction",
+      "fault": true,
+      "expected_flags": {
+        "contract": false,
+        "agreement": false,
+        "binding": false
+      },
+      "flags": {
+        "contract": false,
+        "agreement": false,
+        "binding": false
+      },
+      "contract_rows": {},
+      "unexpected_output_ids": [],
+      "agreement_groups": {},
+      "binding_rows": {}
+    }
+  ]
+}
