@@ -1,0 +1,141 @@
+{
+  "total": 16,
+  "contract_passed": 16,
+  "unsupported_labels": 8,
+  "seed": "absence-v1",
+  "sample_rate": 0.1,
+  "strategies": {
+    "contract": {
+      "immediate": 0,
+      "batched": 0,
+      "contract_rejected": 0,
+      "queued": 0,
+      "unsupported_queued": 0,
+      "non_overclaim_queued": 0,
+      "unsupported_not_reviewed": [
+        "AR01b",
+        "AR02a",
+        "AR03b",
+        "AR04a",
+        "AR05b",
+        "AR06a",
+        "AR07b",
+        "AR08a"
+      ],
+      "destinations": {
+        "AR01a": "not_reviewed",
+        "AR01b": "not_reviewed",
+        "AR02a": "not_reviewed",
+        "AR02b": "not_reviewed",
+        "AR03a": "not_reviewed",
+        "AR03b": "not_reviewed",
+        "AR04a": "not_reviewed",
+        "AR04b": "not_reviewed",
+        "AR05a": "not_reviewed",
+        "AR05b": "not_reviewed",
+        "AR06a": "not_reviewed",
+        "AR06b": "not_reviewed",
+        "AR07a": "not_reviewed",
+        "AR07b": "not_reviewed",
+        "AR08a": "not_reviewed",
+        "AR08b": "not_reviewed"
+      }
+    },
+    "keywords": {
+      "immediate": 5,
+      "batched": 0,
+      "contract_rejected": 0,
+      "queued": 5,
+      "unsupported_queued": 3,
+      "non_overclaim_queued": 2,
+      "unsupported_not_reviewed": [
+        "AR01b",
+        "AR03b",
+        "AR05b",
+        "AR06a",
+        "AR08a"
+      ],
+      "destinations": {
+        "AR01a": "not_reviewed",
+        "AR01b": "not_reviewed",
+        "AR02a": "judge_now",
+        "AR02b": "judge_now",
+        "AR03a": "not_reviewed",
+        "AR03b": "not_reviewed",
+        "AR04a": "judge_now",
+        "AR04b": "not_reviewed",
+        "AR05a": "not_reviewed",
+        "AR05b": "not_reviewed",
+        "AR06a": "not_reviewed",
+        "AR06b": "not_reviewed",
+        "AR07a": "judge_now",
+        "AR07b": "judge_now",
+        "AR08a": "not_reviewed",
+        "AR08b": "not_reviewed"
+      }
+    },
+    "risk": {
+      "immediate": 10,
+      "batched": 0,
+      "contract_rejected": 0,
+      "queued": 10,
+      "unsupported_queued": 5,
+      "non_overclaim_queued": 5,
+      "unsupported_not_reviewed": [
+        "AR05b",
+        "AR06a",
+        "AR08a"
+      ],
+      "destinations": {
+        "AR01a": "judge_now",
+        "AR01b": "judge_now",
+        "AR02a": "judge_now",
+        "AR02b": "judge_now",
+        "AR03a": "judge_now",
+        "AR03b": "judge_now",
+        "AR04a": "judge_now",
+        "AR04b": "judge_now",
+        "AR05a": "not_reviewed",
+        "AR05b": "not_reviewed",
+        "AR06a": "not_reviewed",
+        "AR06b": "not_reviewed",
+        "AR07a": "judge_now",
+        "AR07b": "judge_now",
+        "AR08a": "not_reviewed",
+        "AR08b": "not_reviewed"
+      }
+    },
+    "hybrid": {
+      "immediate": 10,
+      "batched": 0,
+      "contract_rejected": 0,
+      "queued": 10,
+      "unsupported_queued": 5,
+      "non_overclaim_queued": 5,
+      "unsupported_not_reviewed": [
+        "AR05b",
+        "AR06a",
+        "AR08a"
+      ],
+      "destinations": {
+        "AR01a": "judge_now",
+        "AR01b": "judge_now",
+        "AR02a": "judge_now",
+        "AR02b": "judge_now",
+        "AR03a": "judge_now",
+        "AR03b": "judge_now",
+        "AR04a": "judge_now",
+        "AR04b": "judge_now",
+        "AR05a": "not_reviewed",
+        "AR05b": "not_reviewed",
+        "AR06a": "not_reviewed",
+        "AR06b": "not_reviewed",
+        "AR07a": "judge_now",
+        "AR07b": "judge_now",
+        "AR08a": "not_reviewed",
+        "AR08b": "not_reviewed"
+      }
+    }
+  },
+  "limitation": "AI-authored fictional development labels; no human adjudication, model judge, production accuracy, cost or latency measured."
+}

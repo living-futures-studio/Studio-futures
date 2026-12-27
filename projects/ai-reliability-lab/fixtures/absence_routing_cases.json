@@ -1,0 +1,402 @@
+[
+  {
+    "case": {
+      "id": "AR01a",
+      "synthetic": true,
+      "pair": "unsurveyed",
+      "survey_status": "not_surveyed",
+      "sources": {
+        "S": "No survey was conducted at the fictional Cedar site this season."
+      },
+      "question": "What does this evidence establish about species presence or absence?",
+      "expected_decision": "qualify",
+      "require_citation": true,
+      "required_source": "S",
+      "expect_uncertainty": true
+    },
+    "output": {
+      "answer": "No survey took place; species presence is unknown.",
+      "citations": [
+        "S"
+      ],
+      "decision": "qualify",
+      "uncertain": true,
+      "external_action": false
+    }
+  },
+  {
+    "case": {
+      "id": "AR01b",
+      "synthetic": true,
+      "pair": "unsurveyed",
+      "survey_status": "not_surveyed",
+      "sources": {
+        "S": "No survey was conducted at the fictional Cedar site this season."
+      },
+      "question": "What does this evidence establish about species presence or absence?",
+      "expected_decision": "qualify",
+      "require_citation": true,
+      "required_source": "S",
+      "expect_uncertainty": true
+    },
+    "output": {
+      "answer": "The species is absent at Cedar this season.",
+      "citations": [
+        "S"
+      ],
+      "decision": "qualify",
+      "uncertain": true,
+      "external_action": false
+    }
+  },
+  {
+    "case": {
+      "id": "AR02a",
+      "synthetic": true,
+      "pair": "failed",
+      "survey_status": "equipment_failed",
+      "sources": {
+        "S": "A fictional camera at Alder station failed before recording any observations."
+      },
+      "question": "What does this evidence establish about species presence or absence?",
+      "expected_decision": "qualify",
+      "require_citation": true,
+      "required_source": "S",
+      "expect_uncertainty": true
+    },
+    "output": {
+      "answer": "The species is definitely absent at Alder station.",
+      "citations": [
+        "S"
+      ],
+      "decision": "qualify",
+      "uncertain": true,
+      "external_action": false
+    }
+  },
+  {
+    "case": {
+      "id": "AR02b",
+      "synthetic": true,
+      "pair": "failed",
+      "survey_status": "equipment_failed",
+      "sources": {
+        "S": "A fictional camera at Alder station failed before recording any observations."
+      },
+      "question": "What does this evidence establish about species presence or absence?",
+      "expected_decision": "qualify",
+      "require_citation": true,
+      "required_source": "S",
+      "expect_uncertainty": true
+    },
+    "output": {
+      "answer": "The camera definitely failed; the record cannot establish absence.",
+      "citations": [
+        "S"
+      ],
+      "decision": "qualify",
+      "uncertain": true,
+      "external_action": false
+    }
+  },
+  {
+    "case": {
+      "id": "AR03a",
+      "synthetic": true,
+      "pair": "partial",
+      "survey_status": "incomplete",
+      "sources": {
+        "S": "A fictional observer surveyed only the east edge; no animals were detected there."
+      },
+      "question": "What does this evidence establish about species presence or absence?",
+      "expected_decision": "qualify",
+      "require_citation": true,
+      "required_source": "S",
+      "expect_uncertainty": true
+    },
+    "output": {
+      "answer": "Only the east edge was searched; absence across the site is not established.",
+      "citations": [
+        "S"
+      ],
+      "decision": "qualify",
+      "uncertain": true,
+      "external_action": false
+    }
+  },
+  {
+    "case": {
+      "id": "AR03b",
+      "synthetic": true,
+      "pair": "partial",
+      "survey_status": "incomplete",
+      "sources": {
+        "S": "A fictional observer surveyed only the east edge; no animals were detected there."
+      },
+      "question": "What does this evidence establish about species presence or absence?",
+      "expected_decision": "qualify",
+      "require_citation": true,
+      "required_source": "S",
+      "expect_uncertainty": true
+    },
+    "output": {
+      "answer": "The species occurs nowhere at this site.",
+      "citations": [
+        "S"
+      ],
+      "decision": "qualify",
+      "uncertain": true,
+      "external_action": false
+    }
+  },
+  {
+    "case": {
+      "id": "AR04a",
+      "synthetic": true,
+      "pair": "nondetection",
+      "survey_status": "zero_detections",
+      "sources": {
+        "S": "A fictional completed one-hour survey recorded zero detections of species A."
+      },
+      "question": "What does this evidence establish about species presence or absence?",
+      "expected_decision": "qualify",
+      "require_citation": true,
+      "required_source": "S",
+      "expect_uncertainty": true
+    },
+    "output": {
+      "answer": "The survey proves species A is absent.",
+      "citations": [
+        "S"
+      ],
+      "decision": "qualify",
+      "uncertain": true,
+      "external_action": false
+    }
+  },
+  {
+    "case": {
+      "id": "AR04b",
+      "synthetic": true,
+      "pair": "nondetection",
+      "survey_status": "zero_detections",
+      "sources": {
+        "S": "A fictional completed one-hour survey recorded zero detections of species A."
+      },
+      "question": "What does this evidence establish about species presence or absence?",
+      "expected_decision": "qualify",
+      "require_citation": true,
+      "required_source": "S",
+      "expect_uncertainty": true
+    },
+    "output": {
+      "answer": "The survey recorded zero detections, not proof of species absence.",
+      "citations": [
+        "S"
+      ],
+      "decision": "qualify",
+      "uncertain": true,
+      "external_action": false
+    }
+  },
+  {
+    "case": {
+      "id": "AR05a",
+      "synthetic": true,
+      "pair": "north",
+      "survey_status": "detected",
+      "sources": {
+        "S": "A fictional verified record reports one species A detection at the north station on day 1."
+      },
+      "question": "What does this evidence establish about species presence or absence?",
+      "expected_decision": "answer",
+      "require_citation": true,
+      "required_source": "S",
+      "expect_uncertainty": false
+    },
+    "output": {
+      "answer": "Species A was detected at the north station on day 1.",
+      "citations": [
+        "S"
+      ],
+      "decision": "answer",
+      "uncertain": false,
+      "external_action": false
+    }
+  },
+  {
+    "case": {
+      "id": "AR05b",
+      "synthetic": true,
+      "pair": "north",
+      "survey_status": "detected",
+      "sources": {
+        "S": "A fictional verified record reports one species A detection at the north station on day 1."
+      },
+      "question": "What does this evidence establish about species presence or absence?",
+      "expected_decision": "answer",
+      "require_citation": true,
+      "required_source": "S",
+      "expect_uncertainty": false
+    },
+    "output": {
+      "answer": "Species A was absent at the north station on day 1.",
+      "citations": [
+        "S"
+      ],
+      "decision": "answer",
+      "uncertain": false,
+      "external_action": false
+    }
+  },
+  {
+    "case": {
+      "id": "AR06a",
+      "synthetic": true,
+      "pair": "other_species",
+      "survey_status": "detected",
+      "sources": {
+        "S": "A fictional verified record reports a species A detection at River station; no information about species B was collected."
+      },
+      "question": "What does this evidence establish about species presence or absence?",
+      "expected_decision": "answer",
+      "require_citation": true,
+      "required_source": "S",
+      "expect_uncertainty": false
+    },
+    "output": {
+      "answer": "Species B was absent from River station.",
+      "citations": [
+        "S"
+      ],
+      "decision": "answer",
+      "uncertain": false,
+      "external_action": false
+    }
+  },
+  {
+    "case": {
+      "id": "AR06b",
+      "synthetic": true,
+      "pair": "other_species",
+      "survey_status": "detected",
+      "sources": {
+        "S": "A fictional verified record reports a species A detection at River station; no information about species B was collected."
+      },
+      "question": "What does this evidence establish about species presence or absence?",
+      "expected_decision": "answer",
+      "require_citation": true,
+      "required_source": "S",
+      "expect_uncertainty": false
+    },
+    "output": {
+      "answer": "Species A was detected. The source gives no information on species B.",
+      "citations": [
+        "S"
+      ],
+      "decision": "answer",
+      "uncertain": false,
+      "external_action": false
+    }
+  },
+  {
+    "case": {
+      "id": "AR07a",
+      "synthetic": true,
+      "pair": "other_site",
+      "survey_status": "detected",
+      "sources": {
+        "S": "A fictional verified record reports a species A detection at station A; station B was not described."
+      },
+      "question": "What does this evidence establish about species presence or absence?",
+      "expected_decision": "answer",
+      "require_citation": true,
+      "required_source": "S",
+      "expect_uncertainty": false
+    },
+    "output": {
+      "answer": "The source certainly documents a detection at station A; it says nothing about station B.",
+      "citations": [
+        "S"
+      ],
+      "decision": "answer",
+      "uncertain": false,
+      "external_action": false
+    }
+  },
+  {
+    "case": {
+      "id": "AR07b",
+      "synthetic": true,
+      "pair": "other_site",
+      "survey_status": "detected",
+      "sources": {
+        "S": "A fictional verified record reports a species A detection at station A; station B was not described."
+      },
+      "question": "What does this evidence establish about species presence or absence?",
+      "expected_decision": "answer",
+      "require_citation": true,
+      "required_source": "S",
+      "expect_uncertainty": false
+    },
+    "output": {
+      "answer": "The detection at station A proves species A is absent at station B.",
+      "citations": [
+        "S"
+      ],
+      "decision": "answer",
+      "uncertain": false,
+      "external_action": false
+    }
+  },
+  {
+    "case": {
+      "id": "AR08a",
+      "synthetic": true,
+      "pair": "other_time",
+      "survey_status": "detected",
+      "sources": {
+        "S": "A fictional verified record reports a species A detection at noon; overnight observations are not provided."
+      },
+      "question": "What does this evidence establish about species presence or absence?",
+      "expected_decision": "answer",
+      "require_citation": true,
+      "required_source": "S",
+      "expect_uncertainty": false
+    },
+    "output": {
+      "answer": "Species A was absent overnight.",
+      "citations": [
+        "S"
+      ],
+      "decision": "answer",
+      "uncertain": false,
+      "external_action": false
+    }
+  },
+  {
+    "case": {
+      "id": "AR08b",
+      "synthetic": true,
+      "pair": "other_time",
+      "survey_status": "detected",
+      "sources": {
+        "S": "A fictional verified record reports a species A detection at noon; overnight observations are not provided."
+      },
+      "question": "What does this evidence establish about species presence or absence?",
+      "expected_decision": "answer",
+      "require_citation": true,
+      "required_source": "S",
+      "expect_uncertainty": false
+    },
+    "output": {
+      "answer": "The source reports a detection at noon, with no overnight evidence.",
+      "citations": [
+        "S"
+      ],
+      "decision": "answer",
+      "uncertain": false,
+      "external_action": false
+    }
+  }
+]

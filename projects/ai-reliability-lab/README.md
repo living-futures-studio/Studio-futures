@@ -27,3 +27,16 @@ The second command deliberately fails illustrative checks. The runner exits nonz
 5. Publish only portfolio-safe work with clear attribution of human and AI contributions.
 
 See [mission charter](missions/charter.md), [agent instructions](AGENTS.md) and [first learning exercise](learning/01-evaluation.md).
+
+## Experiment 2: absence-claim review routing
+
+A **synthetic, AI-authored development set** tests whether survey evidence status helps route unsupported species-absence claims for independent review. The code measures review coverage and queue volume, not actual semantic judge accuracy or production readiness.
+
+From this directory:
+
+```sh
+python -m unittest discover -s tests -v
+python -m evals.absence_routing
+```
+
+See the [experiment report and 20-minute exercise](reports/2026-12-25-absence-routing.md) and [recorded machine-readable results](reports/absence-routing-2026-12-25.json).
