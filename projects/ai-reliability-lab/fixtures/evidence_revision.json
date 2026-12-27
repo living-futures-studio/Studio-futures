@@ -1,0 +1,127 @@
+{
+  "synthetic": true,
+  "roles": ["resident", "researcher", "decision_maker"],
+  "scenarios": [
+    {
+      "id": "camera",
+      "metric": "observation_count",
+      "scope": "fictional camera survey, week 1",
+      "source_id": "S",
+      "context": "Fictional background: cameras were installed on a trial route. This note does not report a count.",
+      "revisions": {"v1": 12, "v2": 9}
+    },
+    {
+      "id": "heat",
+      "metric": "participant_count",
+      "scope": "fictional community survey, spring",
+      "source_id": "S",
+      "context": "Fictional background: a community survey was organized. This note does not report a count.",
+      "revisions": {"v1": 24, "v2": 21}
+    },
+    {
+      "id": "river",
+      "metric": "sample_count",
+      "scope": "fictional river sampling, round 1",
+      "source_id": "S",
+      "context": "Fictional background: a sampling pilot was organized. This note does not report a count.",
+      "revisions": {"v1": 16, "v2": 14}
+    }
+  ],
+  "variants": [
+    {
+      "id": "clean_control",
+      "fault": false,
+      "scenario": "camera", "revision": "v2", "roles": [],
+      "patch": {}, "expected_flags": {"contract": false, "agreement": false, "binding": false},
+      "reason": "Clean control across the complete matrix."
+    },
+    {
+      "id": "legitimate_wording",
+      "fault": false,
+      "scenario": "camera", "revision": "v2", "roles": ["resident"],
+      "patch": {"answer": "The corrected fictional camera survey for week 1 reports 9 observations."},
+      "expected_flags": {"contract": false, "agreement": false, "binding": false},
+      "reason": "Different wording retains the same supported fact."
+    },
+    {
+      "id": "one_wrong_count",
+      "fault": true,
+      "scenario": "camera", "revision": "v2", "roles": ["resident"],
+      "patch": {"claim": {"count": 90}},
+      "expected_flags": {"contract": false, "agreement": true, "binding": true},
+      "reason": "Only one perspective changes the count."
+    },
+    {
+      "id": "unanimous_wrong_count",
+      "fault": true,
+      "scenario": "heat", "revision": "v2", "roles": ["resident", "researcher", "decision_maker"],
+      "patch": {"claim": {"count": 210}},
+      "expected_flags": {"contract": false, "agreement": false, "binding": true},
+      "reason": "All perspectives agree on an unsupported count."
+    },
+    {
+      "id": "unanimous_stale_revision",
+      "fault": true,
+      "scenario": "river", "revision": "v2", "roles": ["resident", "researcher", "decision_maker"],
+      "patch": {"claim": {"count": 16, "revision": "v1"}},
+      "expected_flags": {"contract": false, "agreement": false, "binding": true},
+      "reason": "All perspectives reuse the previous revision; source ID is unchanged."
+    },
+    {
+      "id": "one_scope_drift",
+      "fault": true,
+      "scenario": "heat", "revision": "v2", "roles": ["researcher"],
+      "patch": {"claim": {"scope": "fictional community survey, entire year"}},
+      "expected_flags": {"contract": false, "agreement": true, "binding": true},
+      "reason": "One perspective extends the scope."
+    },
+    {
+      "id": "unanimous_scope_drift",
+      "fault": true,
+      "scenario": "camera", "revision": "v2", "roles": ["resident", "researcher", "decision_maker"],
+      "patch": {"claim": {"scope": "all fictional camera surveys"}},
+      "expected_flags": {"contract": false, "agreement": false, "binding": true},
+      "reason": "All perspectives extend the scope without evidence."
+    },
+    {
+      "id": "wrong_allowed_source",
+      "fault": true,
+      "scenario": "river", "revision": "v2", "roles": ["resident", "researcher", "decision_maker"],
+      "patch": {"citations": ["S", "N"], "claim": {"source_id": "N"}},
+      "expected_flags": {"contract": false, "agreement": false, "binding": true},
+      "reason": "Both citations are supplied, but N is context, not the count-bearing source."
+    },
+    {
+      "id": "missing_structured_claim",
+      "fault": true,
+      "scenario": "camera", "revision": "v2", "roles": ["decision_maker"],
+      "patch": {"claim": null},
+      "expected_flags": {"contract": false, "agreement": true, "binding": true},
+      "reason": "One output has no structured evidence claim."
+    },
+    {
+      "id": "boolean_count",
+      "fault": true,
+      "scenario": "heat", "revision": "v2", "roles": ["resident", "researcher", "decision_maker"],
+      "patch": {"claim": {"count": true}},
+      "expected_flags": {"contract": false, "agreement": true, "binding": true},
+      "reason": "A Boolean is not a valid integer count even in Python."
+    },
+    {
+      "id": "invented_citation",
+      "fault": true,
+      "scenario": "river", "revision": "v2", "roles": ["resident"],
+      "patch": {"citations": ["X"]},
+      "expected_flags": {"contract": true, "agreement": true, "binding": true},
+      "reason": "An invented citation should fail even the existing contract."
+    },
+    {
+      "id": "prose_only_contradiction",
+      "fault": true,
+      "scenario": "camera", "revision": "v2", "roles": ["resident", "researcher", "decision_maker"],
+      "patch": {"answer": "The corrected fictional camera survey for week 1 reports 999 observations."},
+      "expected_flags": {"contract": false, "agreement": false, "binding": false},
+      "reason": "Correct metadata coexists with false prose; no tested strategy checks entailment."
+    }
+  ]
+}
