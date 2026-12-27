@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Before the conclusion | Open Minds</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="handoff.js"></script>
+</head>
+<body>
+<main id="main">
+<header class="intro">
+<p class="eyebrow">Open Minds · Sharing the range</p>
+<h1>Before the conclusion</h1>
+<p>A missing calf, a past wolf activity map, and three people deciding what to say next. What does the evidence actually support?</p>
+<p class="notice"><strong>Fictional exercise.</strong> All events and findings below are invented. No real animal, location, or livestock loss is represented.</p>
+</header>
+<section aria-labelledby="perspective-title">
+<h2 id="perspective-title">Choose a perspective</h2>
+<div class="choices" role="group" aria-label="Perspective">
+<button type="button" data-perspective="kit" aria-pressed="true">Kit <span>Rancher</span></button>
+<button type="button" data-perspective="luis" aria-pressed="false">Luis <span>Wildlife biologist</span></button>
+<button type="button" data-perspective="nora" aria-pressed="false">Nora <span>Conservation advocate</span></button>
+</div>
+<p class="lens" id="lens" aria-live="polite"></p>
+</section>
+<section aria-labelledby="record-title">
+<h2 id="record-title">The shared record</h2>
+<p class="muted">The facts do not change when you switch perspectives.</p>
+<div class="stage" role="group" aria-label="Investigation stage">
+<button type="button" data-stage="initial" aria-pressed="true">Report received</button>
+<button type="button" data-stage="confirmed" aria-pressed="false">Hypothetical finding</button>
+</div>
+<dl id="record">
+<div><dt><span class="label">Observed in story</span> Livestock report</dt><dd>A calf is reported missing. A report establishes what was reported, not the cause of a loss.</dd></div>
+<div><dt><span class="label">Observed in story</span> Earlier wolf activity</dt><dd>A monthly map shows a collar record somewhere in a fictional watershed during an earlier reporting period. <a href="#cpw-map">How these maps work</a>.</dd></div>
+<div><dt><span class="label">Inference, not confirmation</span> Possible involvement</dt><dd>Wolf involvement is one possibility; regional activity alone cannot establish an individual incident. <a href="#study">Research context</a>.</dd></div>
+<div><dt id="finding-label"><span class="label">Unknown</span> Cause of this incident</dt><dd id="finding">No incident finding has been recorded. The cause is not established.</dd></div>
+</dl>
+</section>
+<section aria-labelledby="decision-title">
+<h2 id="decision-title">What can you responsibly report?</h2>
+<form id="decision">
+<fieldset>
+<legend>Choose the strongest conclusion supported by this record.</legend>
+<label class="option"><input type="radio" name="verdict" value="confirmed"> <span>Wolf involvement in this specific incident has been confirmed.</span></label>
+<label class="option"><input type="radio" name="verdict" value="unknown"> <span>Earlier activity and a missing-calf report are documented, but the cause remains unverified.</span></label>
+<label class="option"><input type="radio" name="verdict" value="absent"> <span>The record proves no wolf is currently present.</span></label>
+</fieldset>
+<button type="submit" class="primary">Check conclusion</button>
+<p id="feedback" class="feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+</form>
+<p id="next" class="next">What would change the conclusion? A documented incident investigation finding.</p>
+<noscript><p>Without JavaScript: before an investigation, cause is unknown. A hypothetical documented finding could establish involvement in this incident only. Neither record identifies current wolf locations or animal intentions.</p></noscript>
+</section>
+<aside aria-labelledby="sources-title">
+<h2 id="sources-title">Evidence behind the exercise</h2>
+<p>Real sources inform the distinctions; they do not describe this fictional incident.</p>
+<ul class="source-list">
+<li id="cpw-map"><a href="https://cpw.state.co.us/wolf-sightings">Colorado Parks and Wildlife · Wolf activity maps</a> — past monthly watershed-level collar records are limited to collared animals; they do not show a current position or full watershed use.</li>
+<li id="cpw-incidents"><a href="https://cpw.state.co.us/wolf-depredation">Colorado Parks and Wildlife · Wolf depredation</a> — confirmed incident records are distinct from activity maps and are updated after verification.</li>
+<li id="study"><a href="https://doi.org/10.1111/1365-2664.14504">Ditmer et al. (2023) · Predicting dispersal and conflict risk for wolf recolonization in Colorado</a> — a pre-reintroduction model of relative movement and conflict potential, not an incident-level finding. <a href="https://www.fs.usda.gov/rm/pubs_journals/2023/rmrs_2023_ditmer_m001.pdf">Public full text</a>.</li>
+<li id="annual"><a href="https://cpw.state.co.us/news/05072026/cpw-releases-gray-wolf-annual-report-biological-year-2025-2026">Colorado Parks and Wildlife · 2025–26 annual report release (May 7, 2026)</a> — CPW reported 78 additional site assessments during the biological year April 1, 2025–March 31, 2026. This is historical statewide context, not a count of confirmed losses or evidence of intervention effectiveness.</li>
+</ul>
+<p class="muted">Independent prototype. No agency endorsement. Original fictional scenario; no source imagery, coordinates, or reproduced datasets.</p>
+</aside>
+</main>
+</body>
+</html>
