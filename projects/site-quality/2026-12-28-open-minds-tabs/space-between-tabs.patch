@@ -1,0 +1,58 @@
+diff --git a/content/space-between.html b/content/space-between.html
+index 1424101..1b42af6 100644
+--- a/content/space-between.html
++++ b/content/space-between.html
+@@ -59 +59 @@
+-<nav class="tabs" role="tablist" aria-label="Explore the research"><button class="tab" aria-selected="true" data-tab="landscape" role="tab">Landscape</button><button class="tab" aria-selected="false" data-tab="evidence" role="tab">Evidence</button><button class="tab" aria-selected="false" data-tab="implications" role="tab">Collaboration</button><button class="tab" aria-selected="false" data-tab="sources" role="tab">Sources</button></nav>
++<nav class="tabs" role="tablist" aria-label="Explore the research"><button class="tab" aria-selected="true" data-tab="landscape" role="tab" id="tab-landscape" aria-controls="landscape" tabindex="0">Landscape</button><button class="tab" aria-selected="false" data-tab="evidence" role="tab" id="tab-evidence" aria-controls="evidence" tabindex="-1">Evidence</button><button class="tab" aria-selected="false" data-tab="implications" role="tab" id="tab-implications" aria-controls="implications" tabindex="-1">Collaboration</button><button class="tab" aria-selected="false" data-tab="sources" role="tab" id="tab-sources" aria-controls="sources" tabindex="-1">Sources</button></nav>
+@@ -61 +61 @@
+-<section id="landscape" role="tabpanel"><div class="intro"><div><div class="eyebrow" style="color:#62816a">Kavango–Zambezi region · Southern Africa</div><h2>Elephants cross national borders.</h2><p>The Kavango–Zambezi Transfrontier Conservation Area (KAZA) covers parts of five countries. In 2022, a joint aerial survey estimated <strong>227,900 elephants</strong> across the surveyed areas. Compare the country estimates, protected areas and seasonal water on the map.</p></div></div>
++<section id="landscape" role="tabpanel" aria-labelledby="tab-landscape" tabindex="0"><div class="intro"><div><div class="eyebrow" style="color:#62816a">Kavango–Zambezi region · Southern Africa</div><h2>Elephants cross national borders.</h2><p>The Kavango–Zambezi Transfrontier Conservation Area (KAZA) covers parts of five countries. In 2022, a joint aerial survey estimated <strong>227,900 elephants</strong> across the surveyed areas. Compare the country estimates, protected areas and seasonal water on the map.</p></div></div>
+@@ -65 +65 @@
+-<section id="evidence" role="tabpanel" hidden><div class="storyhead"><div><h2>Fences can block migration. Habitat extends beyond parks.</h2><p>Follow a zebra migration that returned after a fence was removed, compare modeled priority habitat for seven species, and see what elephant tracking reveals about barriers.</p></div></div><div class="subnav" aria-label="Studies"><button class="sub" data-study="migration" aria-pressed="true">Migration returns</button><button class="sub" data-study="species" aria-pressed="false">Seven species</button><button class="sub" data-study="fences" aria-pressed="false">Fence encounters</button></div>
++<section id="evidence" role="tabpanel" aria-labelledby="tab-evidence" tabindex="0" hidden><div class="storyhead"><div><h2>Fences can block migration. Habitat extends beyond parks.</h2><p>Follow a zebra migration that returned after a fence was removed, compare modeled priority habitat for seven species, and see what elephant tracking reveals about barriers.</p></div></div><div class="subnav" aria-label="Studies"><button class="sub" data-study="migration" aria-pressed="true">Migration returns</button><button class="sub" data-study="species" aria-pressed="false">Seven species</button><button class="sub" data-study="fences" aria-pressed="false">Fence encounters</button></div>
+@@ -92 +92 @@
+-<section id="implications" role="tabpanel" hidden><aside class="panel corridor-tool"><div><span class="tag obs">Research tools · North America</span><h2>Plan a corridor study</h2><p>See how three AI reviewers challenged a proposal about cougar crossings in Washington, or draft your own study using saved research.</p></div><div><a class="btn" href="/propose/corridors#review">Read the proposal →</a><a class="draft-link" href="/propose/corridors">Build a local draft</a></div></aside><section class="panel collab-network" id="network" aria-labelledby="networkTitle"><div class="network-heading"><h2 id="networkTitle">Find organizations working on the same conservation questions.</h2><p>Governments, researchers and conservation groups already work together across KAZA. Find documented shared projects, overlapping research and possible areas for collaboration. This is a selection of published work, not a complete partnership list. <a href="#fieldQuestions">Prepare a question for a potential collaborator.</a></p></div>
++<section id="implications" role="tabpanel" aria-labelledby="tab-implications" tabindex="0" hidden><aside class="panel corridor-tool"><div><span class="tag obs">Research tools · North America</span><h2>Plan a corridor study</h2><p>See how three AI reviewers challenged a proposal about cougar crossings in Washington, or draft your own study using saved research.</p></div><div><a class="btn" href="/propose/corridors#review">Read the proposal →</a><a class="draft-link" href="/propose/corridors">Build a local draft</a></div></aside><section class="panel collab-network" id="network" aria-labelledby="networkTitle"><div class="network-heading"><h2 id="networkTitle">Find organizations working on the same conservation questions.</h2><p>Governments, researchers and conservation groups already work together across KAZA. Find documented shared projects, overlapping research and possible areas for collaboration. This is a selection of published work, not a complete partnership list. <a href="#fieldQuestions">Prepare a question for a potential collaborator.</a></p></div>
+@@ -109 +109 @@
+-<section id="sources" role="tabpanel" hidden><div class="storyhead"><div><h2>Read the original research and data.</h2><p>Check which studies and datasets support the findings, what they measure and where the evidence has limits.</p></div></div><div class="sourcegrid" id="sourceGrid"></div><div class="next"><button class="btn" data-go="implications">Find collaborators and research questions</button></div><div class="note">Independent research prototype. Not affiliated with or endorsed by the institutions mentioned. KAZA is a case study; its evidence cannot be generalized to every African landscape. No individual wildlife track locations, predicted corridor suitability, or implied community consent.</div></section>
++<section id="sources" role="tabpanel" aria-labelledby="tab-sources" tabindex="0" hidden><div class="storyhead"><div><h2>Read the original research and data.</h2><p>Check which studies and datasets support the findings, what they measure and where the evidence has limits.</p></div></div><div class="sourcegrid" id="sourceGrid"></div><div class="next"><button class="btn" data-go="implications">Find collaborators and research questions</button></div><div class="note">Independent research prototype. Not affiliated with or endorsed by the institutions mentioned. KAZA is a case study; its evidence cannot be generalized to every African landscape. No individual wildlife track locations, predicted corridor suitability, or implied community consent.</div></section>
+diff --git a/public/space-between-assets/main-v6.js b/public/space-between-assets/main-v6.js
+index c707c0b..e7fd09c 100644
+--- a/public/space-between-assets/main-v6.js
++++ b/public/space-between-assets/main-v6.js
+@@ -7,2 +7,32 @@ let curr='landscape',selected=null,parkSelected=null,geo=null,water='none',parks
+-function go(tab,scroll=true,updateHash=true){curr=tab;['landscape','evidence','implications','sources'].forEach(n=>$(n).hidden=n!==tab);$$('.tab').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===tab)));if(tab==='landscape'&&geo)drawMap();if(updateHash&&location.hash!=='#'+tab)history.replaceState(null,'','#'+tab);if(scroll)$('main').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}
+-$$('.tab').forEach(b=>b.onclick=()=>go(b.dataset.tab));const initial=location.hash.slice(1);if(['landscape','evidence','implications','sources'].includes(initial))go(initial,false,false);else if(['network','fieldQuestions'].includes(initial)){go('implications',false,false);requestAnimationFrame(()=>$(initial)?.scrollIntoView({block:'start'}));}$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));$('sourceLink').onclick=e=>{e.preventDefault();go('sources')};
++function go(tab,scroll=true,updateHash=true,focusTab=false){
++  curr=tab;
++  ['landscape','evidence','implications','sources'].forEach(n=>$(n).hidden=n!==tab);
++  $$('.tab').forEach(b=>{
++    const active=b.dataset.tab===tab;
++    b.setAttribute('aria-selected',String(active));
++    b.tabIndex=active?0:-1;
++    if(active&&focusTab)b.focus({preventScroll:true});
++  });
++  if(tab==='landscape'&&geo)drawMap();
++  if(updateHash&&location.hash!=='#'+tab)history.replaceState(null,'','#'+tab);
++  if(scroll)$('main').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
++}
++const exhibitTabs=$$('.tab');
++exhibitTabs.forEach((b,index)=>{
++  b.onclick=()=>go(b.dataset.tab);
++  b.onkeydown=e=>{
++    let next;
++    if(e.key==='ArrowRight')next=(index+1)%exhibitTabs.length;
++    else if(e.key==='ArrowLeft')next=(index-1+exhibitTabs.length)%exhibitTabs.length;
++    else if(e.key==='Home')next=0;
++    else if(e.key==='End')next=exhibitTabs.length-1;
++    else return;
++    e.preventDefault();
++    go(exhibitTabs[next].dataset.tab,false,true,true);
++  };
++});
++const initial=location.hash.slice(1);
++if(['landscape','evidence','implications','sources'].includes(initial))go(initial,false,false);
++else if(['network','fieldQuestions'].includes(initial)){go('implications',false,false);requestAnimationFrame(()=>$(initial)?.scrollIntoView({block:'start'}));}
++$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go,true,true,true));
++$('sourceLink').onclick=e=>{e.preventDefault();go('sources',true,true,true)};
