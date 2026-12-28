@@ -1,0 +1,98 @@
+{
+  "RH01": {
+    "expected": "timely_start_confirmed",
+    "rationale": "Authorized chain is present, observed and recorded by cutoff."
+  },
+  "RH02": {
+    "expected": "timely_start_confirmed",
+    "rationale": "Start at the deadline qualifies."
+  },
+  "RH03": {
+    "expected": "timely_start_confirmed",
+    "rationale": "Event order comes from event time, not list order; receipt is available by cutoff."
+  },
+  "RH04": {
+    "expected": "timely_start_confirmed",
+    "rationale": "An identical event ID and payload is a retry, not a second start."
+  },
+  "RH05": {
+    "expected": "unconfirmed",
+    "rationale": "Detection does not establish dispatch or response."
+  },
+  "RH06": {
+    "expected": "unconfirmed",
+    "rationale": "Sending an alert does not confirm a response."
+  },
+  "RH07": {
+    "expected": "unconfirmed",
+    "rationale": "Acknowledgment does not establish a response start."
+  },
+  "RH08": {
+    "expected": "late_start_confirmed",
+    "rationale": "Linked start is verified but misses deadline."
+  },
+  "RH09": {
+    "expected": "unconfirmed",
+    "rationale": "Start is for another incident."
+  },
+  "RH10": {
+    "expected": "unconfirmed",
+    "rationale": "Start applies to stale revision."
+  },
+  "RH11": {
+    "expected": "unconfirmed",
+    "rationale": "Actor is not authorized for this case."
+  },
+  "RH12": {
+    "expected": "unconfirmed",
+    "rationale": "Start does not refer to verified dispatch."
+  },
+  "RH13": {
+    "expected": "unconfirmed",
+    "rationale": "Cannot represent a start following this dispatch."
+  },
+  "RH14": {
+    "expected": "unconfirmed",
+    "rationale": "Event is not available at the evaluation cutoff."
+  },
+  "RH15": {
+    "expected": "unconfirmed",
+    "rationale": "Receipt predates claimed occurrence."
+  },
+  "RH16": {
+    "expected": "unconfirmed",
+    "rationale": "Conflicting available records share event ID; hold case."
+  },
+  "RH17": {
+    "expected": "unconfirmed",
+    "rationale": "An end-to-end chain cannot be established; no assertion of nonresponse."
+  },
+  "RH18": {
+    "expected": "late_start_confirmed",
+    "rationale": "Both dispatch and start are late; start is confirmed as late."
+  },
+  "RH19": {
+    "expected": "unconfirmed",
+    "rationale": "No start observed yet; no negative conclusion."
+  },
+  "RH20": {
+    "expected": "unconfirmed",
+    "rationale": "May have started independently; this policy cannot attribute response to the alert."
+  },
+  "RH21": {
+    "expected": "unconfirmed",
+    "rationale": "Dispatch must come from authorized source."
+  },
+  "RH22": {
+    "expected": "unconfirmed",
+    "rationale": "Boolean timestamp is not an integer minute."
+  },
+  "RH23": {
+    "expected": "unconfirmed",
+    "rationale": "Dispatch is not linked to the observed detection."
+  },
+  "RH24": {
+    "expected": "timely_start_confirmed",
+    "rationale": "Future receipt is unavailable at cutoff; classify from evidence then available."
+  }
+}
