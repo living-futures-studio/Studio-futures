@@ -1,0 +1,400 @@
+{
+  "checked_at": "2026-12-28T17:59:07.889719+00:00",
+  "scope": "HTTP and raw HTML only; no real crawler visits, indexing, rankings, citation or traffic data",
+  "sites": {
+    "open-minds": {
+      "origin": "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site",
+      "robots": {
+        "status": 200,
+        "final_url": "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/robots.txt",
+        "content_type": "text/plain",
+        "x_robots_tag": [],
+        "truncated": false,
+        "parsed": true,
+        "sitemaps": [
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/sitemap.xml"
+        ],
+        "rules_by_path": {
+          "/": {
+            "OAI-SearchBot": true,
+            "Googlebot": true,
+            "GPTBot": true
+          },
+          "/space-between": {
+            "OAI-SearchBot": true,
+            "Googlebot": true,
+            "GPTBot": true
+          },
+          "/sharing-the-range": {
+            "OAI-SearchBot": true,
+            "Googlebot": true,
+            "GPTBot": true
+          },
+          "/the-ocean-we-cant-hear": {
+            "OAI-SearchBot": true,
+            "Googlebot": true,
+            "GPTBot": true
+          }
+        }
+      },
+      "sitemap": {
+        "status": 200,
+        "final_url": "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/sitemap.xml",
+        "content_type": "text/xml",
+        "x_robots_tag": [],
+        "truncated": false,
+        "parsed": true,
+        "urls": [
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/finches",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/elephants",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/octopus",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/cuttlefish",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/lab.html",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/disclosures",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/wildbook-lab",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/world-beyond-our-senses",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/other-forms-of-intelligence",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/listening-without-assuming",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/meadow-lab",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/flower-lab",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/between-the-points",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/knowing-when-to-stop",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/wolves/coexistence",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/wolves/listening",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/wolves/perspectives",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/wolves/tracks",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/wolves/willows",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/wolves/winter",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/wolves",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/animal-learning",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/birdcode-study",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/space-between",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/sharing-the-range",
+          "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/the-ocean-we-cant-hear"
+        ]
+      },
+      "pages": [
+        {
+          "status": 200,
+          "final_url": "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/",
+          "content_type": "text/html; charset=utf-8",
+          "x_robots_tag": [],
+          "truncated": false,
+          "metadata_checked": true,
+          "title": "Open Minds \u00b7 What can we learn from the living world?",
+          "h1": [
+            "What can we learn from the living world?"
+          ],
+          "descriptions": [
+            "Explore animal minds, test ideas inspired by bees and discover how AI can help protect wildlife. Try interactive stories for your conservation website."
+          ],
+          "canonicals": [
+            "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/"
+          ],
+          "robots_meta": {},
+          "requested_url": "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/",
+          "sitemap_exact_url": true
+        },
+        {
+          "status": 200,
+          "final_url": "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/space-between",
+          "content_type": "text/html; charset=utf-8",
+          "x_robots_tag": [],
+          "truncated": false,
+          "metadata_checked": true,
+          "title": "The Space Between: Why wildlife corridors matter | Open Minds",
+          "h1": [
+            "The Space Between."
+          ],
+          "descriptions": [
+            "Explore research and real geography behind wildlife connectivity in southern Africa."
+          ],
+          "canonicals": [
+            "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/space-between"
+          ],
+          "robots_meta": {},
+          "requested_url": "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/space-between",
+          "sitemap_exact_url": true
+        },
+        {
+          "status": 200,
+          "final_url": "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/sharing-the-range",
+          "content_type": "text/html; charset=utf-8",
+          "x_robots_tag": [],
+          "truncated": false,
+          "metadata_checked": true,
+          "title": "Sharing the Range. | Open Minds",
+          "h1": [
+            "Sharing the Range."
+          ],
+          "descriptions": [
+            "Explore Colorado wolf restoration, county-level range-rider effort, livestock coexistence research and documented conservation collaborations."
+          ],
+          "canonicals": [
+            "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/sharing-the-range"
+          ],
+          "robots_meta": {},
+          "requested_url": "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/sharing-the-range",
+          "sitemap_exact_url": true
+        },
+        {
+          "status": 200,
+          "final_url": "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/the-ocean-we-cant-hear",
+          "content_type": "text/html; charset=utf-8",
+          "x_robots_tag": [],
+          "truncated": false,
+          "metadata_checked": true,
+          "title": "The Ocean We Can\u2019t Hear. | Open Minds",
+          "h1": [
+            "The Ocean We Can\u2019t Hear."
+          ],
+          "descriptions": [
+            "Explore research on underwater sound, vessel slowdowns, orca communication and marine conservation collaboration in the Salish Sea."
+          ],
+          "canonicals": [
+            "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/the-ocean-we-cant-hear"
+          ],
+          "robots_meta": {},
+          "requested_url": "https://open-minds-bird-lab-rs.strollingcrumb5.chatgpt.site/the-ocean-we-cant-hear",
+          "sitemap_exact_url": true
+        }
+      ]
+    },
+    "living-world-lab": {
+      "origin": "https://living-world-lab-rs.strollingcrumb5.chatgpt.site",
+      "robots": {
+        "status": 200,
+        "final_url": "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/robots.txt",
+        "content_type": "text/plain; charset=utf-8",
+        "x_robots_tag": [],
+        "truncated": false,
+        "parsed": true,
+        "sitemaps": [
+          "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/sitemap.xml"
+        ],
+        "rules_by_path": {
+          "/": {
+            "OAI-SearchBot": true,
+            "Googlebot": true,
+            "GPTBot": true
+          }
+        }
+      },
+      "sitemap": {
+        "status": 200,
+        "final_url": "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/sitemap.xml",
+        "content_type": "application/xml",
+        "x_robots_tag": [],
+        "truncated": false,
+        "parsed": true,
+        "urls": [
+          "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/",
+          "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/shared-ground.html",
+          "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/wildstart",
+          "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/wildstart-study",
+          "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/open-minds",
+          "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/field-brief",
+          "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/outreach-kit",
+          "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/pilot-builder",
+          "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/pilot-report",
+          "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/pilot-listening",
+          "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/pilot-support",
+          "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/ai-toolkit",
+          "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/rescue-desk",
+          "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/first-shift.html"
+        ]
+      },
+      "pages": [
+        {
+          "status": 200,
+          "final_url": "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/",
+          "content_type": "text/html; charset=utf-8",
+          "x_robots_tag": [],
+          "truncated": false,
+          "metadata_checked": true,
+          "title": "Living World Lab \u2014 Conservation AI Design Studio",
+          "h1": [
+            "Help more peopleprotect wildlife."
+          ],
+          "descriptions": [
+            "An independent design studio helping conservation nonprofits, scientists and educators engage the public through product design and responsible AI."
+          ],
+          "canonicals": [
+            "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/"
+          ],
+          "robots_meta": {},
+          "requested_url": "https://living-world-lab-rs.strollingcrumb5.chatgpt.site/",
+          "sitemap_exact_url": true
+        }
+      ]
+    },
+    "review-window": {
+      "origin": "https://the-review-window-rsi.strollingcrumb5.chatgpt.site",
+      "robots": {
+        "status": 200,
+        "final_url": "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/robots.txt",
+        "content_type": "text/plain",
+        "x_robots_tag": [],
+        "truncated": false,
+        "parsed": true,
+        "sitemaps": [
+          "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/sitemap.xml"
+        ],
+        "rules_by_path": {
+          "/": {
+            "OAI-SearchBot": true,
+            "Googlebot": true,
+            "GPTBot": true
+          },
+          "/lab": {
+            "OAI-SearchBot": true,
+            "Googlebot": true,
+            "GPTBot": true
+          },
+          "/week": {
+            "OAI-SearchBot": true,
+            "Googlebot": true,
+            "GPTBot": true
+          }
+        }
+      },
+      "sitemap": {
+        "status": 200,
+        "final_url": "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/sitemap.xml",
+        "content_type": "text/xml",
+        "x_robots_tag": [],
+        "truncated": false,
+        "parsed": true,
+        "urls": [
+          "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/",
+          "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/lab",
+          "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/week",
+          "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/case-study",
+          "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/safety-warning"
+        ]
+      },
+      "pages": [
+        {
+          "status": 200,
+          "final_url": "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/",
+          "content_type": "text/html; charset=utf-8",
+          "x_robots_tag": [],
+          "truncated": false,
+          "metadata_checked": true,
+          "title": "The Review Window \u00b7 Explore AI policy",
+          "h1": [
+            "How could AI affect you?"
+          ],
+          "descriptions": [
+            "Explore AI\u2019s impact on jobs, the economy, privacy, safety and learning. Compare proposed U.S. bills, Colorado laws and your options."
+          ],
+          "canonicals": [
+            "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/"
+          ],
+          "robots_meta": {},
+          "requested_url": "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/",
+          "sitemap_exact_url": true
+        },
+        {
+          "status": 200,
+          "final_url": "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/lab",
+          "content_type": "text/html; charset=utf-8",
+          "x_robots_tag": [],
+          "truncated": false,
+          "metadata_checked": true,
+          "title": "AI oversight simulator \u00b7 The Review Window",
+          "h1": [
+            "AI oversight simulator"
+          ],
+          "descriptions": [
+            "Simulate how filing dates, safety plans and independent review could affect a fictional AI lab under two proposed US bills and two alternatives."
+          ],
+          "canonicals": [
+            "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/lab"
+          ],
+          "robots_meta": {},
+          "requested_url": "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/lab",
+          "sitemap_exact_url": true
+        },
+        {
+          "status": 200,
+          "final_url": "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/week",
+          "content_type": "text/html; charset=utf-8",
+          "x_robots_tag": [],
+          "truncated": false,
+          "metadata_checked": true,
+          "title": "Run an AI lab for one week \u00b7 The Review Window",
+          "h1": [],
+          "descriptions": [
+            "Run a fictional AI lab for a week. Decide when to report a concern and compare how proposed oversight rules could change the outcome."
+          ],
+          "canonicals": [
+            "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/week"
+          ],
+          "robots_meta": {},
+          "requested_url": "https://the-review-window-rsi.strollingcrumb5.chatgpt.site/week",
+          "sitemap_exact_url": true
+        }
+      ]
+    },
+    "the-measure": {
+      "origin": "https://the-measure-ai.strollingcrumb5.chatgpt.site",
+      "robots": {
+        "status": 200,
+        "final_url": "https://the-measure-ai.strollingcrumb5.chatgpt.site/robots.txt",
+        "content_type": "text/plain; charset=utf-8",
+        "x_robots_tag": [],
+        "truncated": false,
+        "parsed": true,
+        "sitemaps": [
+          "https://the-measure-ai.strollingcrumb5.chatgpt.site/sitemap.xml"
+        ],
+        "rules_by_path": {
+          "/": {
+            "OAI-SearchBot": true,
+            "Googlebot": true,
+            "GPTBot": true
+          }
+        }
+      },
+      "sitemap": {
+        "status": 200,
+        "final_url": "https://the-measure-ai.strollingcrumb5.chatgpt.site/sitemap.xml",
+        "content_type": "application/xml",
+        "x_robots_tag": [],
+        "truncated": false,
+        "parsed": true,
+        "urls": [
+          "https://the-measure-ai.strollingcrumb5.chatgpt.site/",
+          "https://the-measure-ai.strollingcrumb5.chatgpt.site/time.html",
+          "https://the-measure-ai.strollingcrumb5.chatgpt.site/disclosures.html",
+          "https://the-measure-ai.strollingcrumb5.chatgpt.site/decision-rights.html"
+        ]
+      },
+      "pages": [
+        {
+          "status": 200,
+          "final_url": "https://the-measure-ai.strollingcrumb5.chatgpt.site/",
+          "content_type": "text/html; charset=utf-8",
+          "x_robots_tag": [],
+          "truncated": false,
+          "metadata_checked": true,
+          "title": "The Measure \u2014 Six decisions about trust",
+          "h1": [
+            "What happens when we put our trust in AI?"
+          ],
+          "descriptions": [
+            "Make decisions in six fictional stories about AI trust, then compare each scripted outcome with the research that inspired it."
+          ],
+          "canonicals": [
+            "https://the-measure-ai.strollingcrumb5.chatgpt.site/"
+          ],
+          "robots_meta": {},
+          "requested_url": "https://the-measure-ai.strollingcrumb5.chatgpt.site/",
+          "sitemap_exact_url": true
+        }
+      ]
+    }
+  }
+}
