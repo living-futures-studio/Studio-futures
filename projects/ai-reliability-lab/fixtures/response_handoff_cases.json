@@ -1,0 +1,1056 @@
+{
+  "synthetic": true,
+  "time_unit": "fictional minutes from incident opening",
+  "cases": [
+    {
+      "id": "RH01",
+      "title": "Timely linked start",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 7,
+          "recorded_at": 8,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH02",
+      "title": "Inclusive deadline",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 10,
+          "recorded_at": 10,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH03",
+      "title": "Unordered input, delayed record",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 7,
+          "recorded_at": 14,
+          "parent": "s1"
+        },
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        }
+      ]
+    },
+    {
+      "id": "RH04",
+      "title": "Identical delivery retry",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 7,
+          "recorded_at": 8,
+          "parent": "s1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 7,
+          "recorded_at": 8,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH05",
+      "title": "Detection only",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        }
+      ]
+    },
+    {
+      "id": "RH06",
+      "title": "Dispatch only",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        }
+      ]
+    },
+    {
+      "id": "RH07",
+      "title": "Acknowledgment only",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "acknowledged",
+          "actor": "crew-A",
+          "at": 7,
+          "recorded_at": 8,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH08",
+      "title": "Late start",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 12,
+          "recorded_at": 13,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH09",
+      "title": "Different incident",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I2",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 7,
+          "recorded_at": 8,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH10",
+      "title": "Stale incident revision",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 1,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 7,
+          "recorded_at": 8,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH11",
+      "title": "Unauthorized responder",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-B",
+          "at": 7,
+          "recorded_at": 8,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH12",
+      "title": "Wrong dispatch parent",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 7,
+          "recorded_at": 8,
+          "parent": "s2"
+        }
+      ]
+    },
+    {
+      "id": "RH13",
+      "title": "Start before dispatch",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 2,
+          "recorded_at": 4,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH14",
+      "title": "Not yet received",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 7,
+          "recorded_at": 16,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH15",
+      "title": "Impossible receipt",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 7,
+          "recorded_at": 6,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH16",
+      "title": "Conflicting event ID",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 7,
+          "recorded_at": 8,
+          "parent": "s1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 9,
+          "recorded_at": 9,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH17",
+      "title": "Missing detection evidence",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 7,
+          "recorded_at": 8,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH18",
+      "title": "Late dispatch and start",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 11,
+          "recorded_at": 11,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 12,
+          "recorded_at": 13,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH19",
+      "title": "Still within window",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 8,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        }
+      ]
+    },
+    {
+      "id": "RH20",
+      "title": "Independent start without dispatch",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 7,
+          "recorded_at": 8,
+          "parent": null
+        }
+      ]
+    },
+    {
+      "id": "RH21",
+      "title": "Untrusted event source",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "untrusted",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 7,
+          "recorded_at": 8,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH22",
+      "title": "Malformed timestamp",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": true,
+          "recorded_at": 8,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH23",
+      "title": "Wrong detection parent",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d2"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 7,
+          "recorded_at": 8,
+          "parent": "s1"
+        }
+      ]
+    },
+    {
+      "id": "RH24",
+      "title": "Conflicting later retry not yet visible",
+      "incident": "I1",
+      "revision": 2,
+      "deadline": 10,
+      "as_of": 15,
+      "authorized": {
+        "detected": "sensor",
+        "dispatched": "dispatcher",
+        "response_started": "crew-A"
+      },
+      "events": [
+        {
+          "id": "d1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "detected",
+          "actor": "sensor",
+          "at": 1,
+          "recorded_at": 1,
+          "parent": null
+        },
+        {
+          "id": "s1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "dispatched",
+          "actor": "dispatcher",
+          "at": 3,
+          "recorded_at": 3,
+          "parent": "d1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 7,
+          "recorded_at": 8,
+          "parent": "s1"
+        },
+        {
+          "id": "r1",
+          "incident": "I1",
+          "revision": 2,
+          "kind": "response_started",
+          "actor": "crew-A",
+          "at": 11,
+          "recorded_at": 16,
+          "parent": "s1"
+        }
+      ]
+    }
+  ]
+}

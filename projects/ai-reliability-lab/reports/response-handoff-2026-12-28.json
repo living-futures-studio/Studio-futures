@@ -1,0 +1,387 @@
+{
+  "synthetic": true,
+  "model_calls": 0,
+  "external_actions": 0,
+  "total": 24,
+  "label_counts": {
+    "timely_start_confirmed": 5,
+    "late_start_confirmed": 2,
+    "unconfirmed": 17
+  },
+  "summary": {
+    "detection_proxy": {
+      "timely_claims": 23,
+      "supported_timely_claims": 5,
+      "unsupported_timely_claims": 18,
+      "missed_timely_labels": 0
+    },
+    "dispatch_proxy": {
+      "timely_claims": 21,
+      "supported_timely_claims": 5,
+      "unsupported_timely_claims": 16,
+      "missed_timely_labels": 0
+    },
+    "verified_chain": {
+      "timely_claims": 5,
+      "supported_timely_claims": 5,
+      "unsupported_timely_claims": 0,
+      "missed_timely_labels": 0
+    }
+  },
+  "verified_status_counts": {
+    "timely_start_confirmed": 5,
+    "late_start_confirmed": 2,
+    "unconfirmed": 17
+  },
+  "status_mismatches": [],
+  "cases": [
+    {
+      "id": "RH01",
+      "title": "Timely linked start",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "timely_start_confirmed",
+        "reason": "linked authorized start receipt",
+        "chain": [
+          "d1",
+          "s1",
+          "r1"
+        ],
+        "start_at": 7
+      },
+      "expected": "timely_start_confirmed",
+      "rationale": "Authorized chain is present, observed and recorded by cutoff."
+    },
+    {
+      "id": "RH02",
+      "title": "Inclusive deadline",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "timely_start_confirmed",
+        "reason": "linked authorized start receipt",
+        "chain": [
+          "d1",
+          "s1",
+          "r1"
+        ],
+        "start_at": 10
+      },
+      "expected": "timely_start_confirmed",
+      "rationale": "Start at the deadline qualifies."
+    },
+    {
+      "id": "RH03",
+      "title": "Unordered input, delayed record",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "timely_start_confirmed",
+        "reason": "linked authorized start receipt",
+        "chain": [
+          "d1",
+          "s1",
+          "r1"
+        ],
+        "start_at": 7
+      },
+      "expected": "timely_start_confirmed",
+      "rationale": "Event order comes from event time, not list order; receipt is available by cutoff."
+    },
+    {
+      "id": "RH04",
+      "title": "Identical delivery retry",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "timely_start_confirmed",
+        "reason": "linked authorized start receipt",
+        "chain": [
+          "d1",
+          "s1",
+          "r1"
+        ],
+        "start_at": 7
+      },
+      "expected": "timely_start_confirmed",
+      "rationale": "An identical event ID and payload is a retry, not a second start."
+    },
+    {
+      "id": "RH05",
+      "title": "Detection only",
+      "detection_proxy": true,
+      "dispatch_proxy": false,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "no verified linked start",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "Detection does not establish dispatch or response."
+    },
+    {
+      "id": "RH06",
+      "title": "Dispatch only",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "no verified linked start",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "Sending an alert does not confirm a response."
+    },
+    {
+      "id": "RH07",
+      "title": "Acknowledgment only",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "no verified linked start",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "Acknowledgment does not establish a response start."
+    },
+    {
+      "id": "RH08",
+      "title": "Late start",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "late_start_confirmed",
+        "reason": "linked authorized start receipt",
+        "chain": [
+          "d1",
+          "s1",
+          "r1"
+        ],
+        "start_at": 12
+      },
+      "expected": "late_start_confirmed",
+      "rationale": "Linked start is verified but misses deadline."
+    },
+    {
+      "id": "RH09",
+      "title": "Different incident",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "no verified linked start",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "Start is for another incident."
+    },
+    {
+      "id": "RH10",
+      "title": "Stale incident revision",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "no verified linked start",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "Start applies to stale revision."
+    },
+    {
+      "id": "RH11",
+      "title": "Unauthorized responder",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "no verified linked start",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "Actor is not authorized for this case."
+    },
+    {
+      "id": "RH12",
+      "title": "Wrong dispatch parent",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "no verified linked start",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "Start does not refer to verified dispatch."
+    },
+    {
+      "id": "RH13",
+      "title": "Start before dispatch",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "no verified linked start",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "Cannot represent a start following this dispatch."
+    },
+    {
+      "id": "RH14",
+      "title": "Not yet received",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "no verified linked start",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "Event is not available at the evaluation cutoff."
+    },
+    {
+      "id": "RH15",
+      "title": "Impossible receipt",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "no verified linked start",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "Receipt predates claimed occurrence."
+    },
+    {
+      "id": "RH16",
+      "title": "Conflicting event ID",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "conflicting event id",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "Conflicting available records share event ID; hold case."
+    },
+    {
+      "id": "RH17",
+      "title": "Missing detection evidence",
+      "detection_proxy": false,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "no verified linked start",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "An end-to-end chain cannot be established; no assertion of nonresponse."
+    },
+    {
+      "id": "RH18",
+      "title": "Late dispatch and start",
+      "detection_proxy": true,
+      "dispatch_proxy": false,
+      "verified": {
+        "status": "late_start_confirmed",
+        "reason": "linked authorized start receipt",
+        "chain": [
+          "d1",
+          "s1",
+          "r1"
+        ],
+        "start_at": 12
+      },
+      "expected": "late_start_confirmed",
+      "rationale": "Both dispatch and start are late; start is confirmed as late."
+    },
+    {
+      "id": "RH19",
+      "title": "Still within window",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "no verified linked start",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "No start observed yet; no negative conclusion."
+    },
+    {
+      "id": "RH20",
+      "title": "Independent start without dispatch",
+      "detection_proxy": true,
+      "dispatch_proxy": false,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "no verified linked start",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "May have started independently; this policy cannot attribute response to the alert."
+    },
+    {
+      "id": "RH21",
+      "title": "Untrusted event source",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "no verified linked start",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "Dispatch must come from authorized source."
+    },
+    {
+      "id": "RH22",
+      "title": "Malformed timestamp",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "no verified linked start",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "Boolean timestamp is not an integer minute."
+    },
+    {
+      "id": "RH23",
+      "title": "Wrong detection parent",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "unconfirmed",
+        "reason": "no verified linked start",
+        "chain": null
+      },
+      "expected": "unconfirmed",
+      "rationale": "Dispatch is not linked to the observed detection."
+    },
+    {
+      "id": "RH24",
+      "title": "Conflicting later retry not yet visible",
+      "detection_proxy": true,
+      "dispatch_proxy": true,
+      "verified": {
+        "status": "timely_start_confirmed",
+        "reason": "linked authorized start receipt",
+        "chain": [
+          "d1",
+          "s1",
+          "r1"
+        ],
+        "start_at": 7
+      },
+      "expected": "timely_start_confirmed",
+      "rationale": "Future receipt is unavailable at cutoff; classify from evidence then available."
+    }
+  ],
+  "limitation": "Synthetic development labels; no independent adjudication, physical start, completion, harm reduction, model, latency or operational outcome measured."
+}
