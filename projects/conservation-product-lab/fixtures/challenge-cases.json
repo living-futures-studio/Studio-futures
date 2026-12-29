@@ -1,0 +1,8 @@
+[
+  {"id":"two photos same record", "csv":"Encounter.mediaAsset0,Encounter.mediaAsset1\nFrame 1.jpg,Frame 2.jpeg\n", "inventory":["Frame 1.jpg","Frame 2.jpeg"]},
+  {"id":"only additional photo exists", "csv":"Encounter.mediaAsset0,Encounter.mediaAsset1\n,Frame 2.jpeg\n", "inventory":["Frame 2.jpeg"]},
+  {"id":"near match", "csv":"Encounter.mediaAsset0\nFrame 01.jpg\n", "inventory":["Frame 1.jpg"]},
+  {"id":"padded name", "csv":"Encounter.mediaAsset0\nFrame 1.jpg \n", "inventory":["Frame 1.jpg"]},
+  {"id":"extension outside local profile", "csv":"Encounter.mediaAsset0\nFrame 1.tif\n", "inventory":["Frame 1.tif"]},
+  {"id":"metadata is outside scope", "csv":"Encounter.mediaAsset0,Encounter.year\nFrame 1.jpg,not a year\n", "inventory":["Frame 1.jpg"]}
+]

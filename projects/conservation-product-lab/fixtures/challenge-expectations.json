@@ -1,0 +1,8 @@
+[
+  {"id":"two photos same record","verdict":"NAME_CHECK_CLEAR","codes":[]},
+  {"id":"only additional photo exists","verdict":"BLOCK","codes":["PHOTO_ZERO_EMPTY"]},
+  {"id":"near match","verdict":"BLOCK","codes":["NO_UNIQUE_EXACT_MATCH","UNREFERENCED_INVENTORY"]},
+  {"id":"padded name","verdict":"BLOCK","codes":["ASSET_NAME_POLICY_REVIEW","NO_UNIQUE_EXACT_MATCH","UNREFERENCED_INVENTORY"]},
+  {"id":"extension outside local profile","verdict":"REVIEW","codes":["OUTSIDE_PHOTO_EXTENSION_PROFILE"]},
+  {"id":"metadata is outside scope","verdict":"NAME_CHECK_CLEAR","codes":[]}
+]

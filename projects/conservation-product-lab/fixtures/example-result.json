@@ -1,0 +1,20 @@
+{
+  "scope": "flat CSV photo-batch name check only",
+  "encounter_rows": 3,
+  "inventory_entries": 4,
+  "verdict": "BLOCK",
+  "issues": [
+    {
+      "severity": "BLOCK",
+      "code": "NO_UNIQUE_EXACT_MATCH",
+      "record": 2,
+      "column": "Encounter.mediaAsset0"
+    },
+    {
+      "severity": "REVIEW",
+      "code": "UNREFERENCED_INVENTORY",
+      "inventory_item": 4
+    }
+  ],
+  "next": "Human metadata, rights, location sensitivity and native importer review required."
+}
