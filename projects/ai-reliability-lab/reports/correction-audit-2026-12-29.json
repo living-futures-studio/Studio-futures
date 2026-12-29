@@ -1,0 +1,369 @@
+{
+  "expected_supported_reviews": 8,
+  "ledger_mismatches": [],
+  "policies": {
+    "overwrite": {
+      "accepted": 17,
+      "apparent_accuracy": 1.0,
+      "apparent_correct": 17,
+      "original_predictions_retained_all": 7,
+      "supported_review_labels": 5,
+      "supported_rows_with_original": 3,
+      "unsupported_review_labels": 12
+    },
+    "separate_ledger": {
+      "accepted": 8,
+      "apparent_accuracy": 0.5,
+      "apparent_correct": 4,
+      "original_predictions_retained_all": 18,
+      "supported_review_labels": 8,
+      "supported_rows_with_original": 8,
+      "unsupported_review_labels": 0
+    }
+  },
+  "rows": [
+    {
+      "expected": {
+        "eligible": true,
+        "original": "class-a",
+        "reviewed": "class-b"
+      },
+      "id": "CA01",
+      "overwrite": {
+        "eligible": true,
+        "original": "class-b",
+        "reviewed": "class-b"
+      },
+      "separate_ledger": {
+        "eligible": true,
+        "original": "class-a",
+        "reason": "linked confirmed review",
+        "reviewed": "class-b"
+      }
+    },
+    {
+      "expected": {
+        "eligible": true,
+        "original": "class-b",
+        "reviewed": "class-b"
+      },
+      "id": "CA02",
+      "overwrite": {
+        "eligible": true,
+        "original": "class-b",
+        "reviewed": "class-b"
+      },
+      "separate_ledger": {
+        "eligible": true,
+        "original": "class-b",
+        "reason": "linked confirmed review",
+        "reviewed": "class-b"
+      }
+    },
+    {
+      "expected": {
+        "eligible": true,
+        "original": "class-a",
+        "reviewed": "class-a"
+      },
+      "id": "CA03",
+      "overwrite": {
+        "eligible": true,
+        "original": "class-a",
+        "reviewed": "class-a"
+      },
+      "separate_ledger": {
+        "eligible": true,
+        "original": "class-a",
+        "reason": "linked confirmed review",
+        "reviewed": "class-a"
+      }
+    },
+    {
+      "expected": {
+        "eligible": true,
+        "original": "class-a",
+        "reviewed": "class-b"
+      },
+      "id": "CA04",
+      "overwrite": {
+        "eligible": true,
+        "original": "class-b",
+        "reviewed": "class-b"
+      },
+      "separate_ledger": {
+        "eligible": true,
+        "original": "class-a",
+        "reason": "linked confirmed review",
+        "reviewed": "class-b"
+      }
+    },
+    {
+      "expected": {
+        "eligible": true,
+        "original": "class-a",
+        "reviewed": "class-a"
+      },
+      "id": "CA05",
+      "overwrite": {
+        "eligible": true,
+        "original": "class-a",
+        "reviewed": "class-a"
+      },
+      "separate_ledger": {
+        "eligible": true,
+        "original": "class-a",
+        "reason": "linked confirmed review",
+        "reviewed": "class-a"
+      }
+    },
+    {
+      "expected": {
+        "eligible": true,
+        "original": "class-a",
+        "reviewed": "class-b"
+      },
+      "id": "CA06",
+      "overwrite": {
+        "eligible": true,
+        "original": "class-a",
+        "reviewed": "class-a"
+      },
+      "separate_ledger": {
+        "eligible": true,
+        "original": "class-a",
+        "reason": "linked confirmed review",
+        "reviewed": "class-b"
+      }
+    },
+    {
+      "expected": {
+        "eligible": false,
+        "original": "class-a",
+        "reviewed": null
+      },
+      "id": "CA07",
+      "overwrite": {
+        "eligible": false,
+        "original": "class-a",
+        "reviewed": null
+      },
+      "separate_ledger": {
+        "eligible": false,
+        "original": "class-a",
+        "reason": "no eligible review",
+        "reviewed": null
+      }
+    },
+    {
+      "expected": {
+        "eligible": false,
+        "original": "class-a",
+        "reviewed": null
+      },
+      "id": "CA08",
+      "overwrite": {
+        "eligible": true,
+        "original": "class-b",
+        "reviewed": "class-b"
+      },
+      "separate_ledger": {
+        "eligible": false,
+        "original": "class-a",
+        "reason": "no eligible review",
+        "reviewed": null
+      }
+    },
+    {
+      "expected": {
+        "eligible": false,
+        "original": "class-a",
+        "reviewed": null
+      },
+      "id": "CA09",
+      "overwrite": {
+        "eligible": true,
+        "original": "class-b",
+        "reviewed": "class-b"
+      },
+      "separate_ledger": {
+        "eligible": false,
+        "original": "class-a",
+        "reason": "no eligible review",
+        "reviewed": null
+      }
+    },
+    {
+      "expected": {
+        "eligible": false,
+        "original": "class-a",
+        "reviewed": null
+      },
+      "id": "CA10",
+      "overwrite": {
+        "eligible": true,
+        "original": "class-b",
+        "reviewed": "class-b"
+      },
+      "separate_ledger": {
+        "eligible": false,
+        "original": "class-a",
+        "reason": "no eligible review",
+        "reviewed": null
+      }
+    },
+    {
+      "expected": {
+        "eligible": false,
+        "original": "class-a",
+        "reviewed": null
+      },
+      "id": "CA11",
+      "overwrite": {
+        "eligible": true,
+        "original": "class-b",
+        "reviewed": "class-b"
+      },
+      "separate_ledger": {
+        "eligible": false,
+        "original": "class-a",
+        "reason": "no eligible review",
+        "reviewed": null
+      }
+    },
+    {
+      "expected": {
+        "eligible": false,
+        "original": "class-a",
+        "reviewed": null
+      },
+      "id": "CA12",
+      "overwrite": {
+        "eligible": true,
+        "original": "class-b",
+        "reviewed": "class-b"
+      },
+      "separate_ledger": {
+        "eligible": false,
+        "original": "class-a",
+        "reason": "no eligible review",
+        "reviewed": null
+      }
+    },
+    {
+      "expected": {
+        "eligible": false,
+        "original": "class-a",
+        "reviewed": null
+      },
+      "id": "CA13",
+      "overwrite": {
+        "eligible": true,
+        "original": "class-a",
+        "reviewed": "class-a"
+      },
+      "separate_ledger": {
+        "eligible": false,
+        "original": "class-a",
+        "reason": "missing or conflicting revisions",
+        "reviewed": null
+      }
+    },
+    {
+      "expected": {
+        "eligible": false,
+        "original": "class-a",
+        "reviewed": null
+      },
+      "id": "CA14",
+      "overwrite": {
+        "eligible": true,
+        "original": null,
+        "reviewed": null
+      },
+      "separate_ledger": {
+        "eligible": false,
+        "original": "class-a",
+        "reason": "review withdrawn",
+        "reviewed": null
+      }
+    },
+    {
+      "expected": {
+        "eligible": false,
+        "original": "class-a",
+        "reviewed": null
+      },
+      "id": "CA15",
+      "overwrite": {
+        "eligible": true,
+        "original": "class-b",
+        "reviewed": "class-b"
+      },
+      "separate_ledger": {
+        "eligible": false,
+        "original": "class-a",
+        "reason": "missing or conflicting revisions",
+        "reviewed": null
+      }
+    },
+    {
+      "expected": {
+        "eligible": true,
+        "original": "class-a",
+        "reviewed": "class-b"
+      },
+      "id": "CA16",
+      "overwrite": {
+        "eligible": true,
+        "original": "class-a",
+        "reviewed": "class-a"
+      },
+      "separate_ledger": {
+        "eligible": true,
+        "original": "class-a",
+        "reason": "linked confirmed review",
+        "reviewed": "class-b"
+      }
+    },
+    {
+      "expected": {
+        "eligible": false,
+        "original": "class-a",
+        "reviewed": null
+      },
+      "id": "CA17",
+      "overwrite": {
+        "eligible": true,
+        "original": "class-b",
+        "reviewed": "class-b"
+      },
+      "separate_ledger": {
+        "eligible": false,
+        "original": "class-a",
+        "reason": "nonmonotonic revision chain",
+        "reviewed": null
+      }
+    },
+    {
+      "expected": {
+        "eligible": true,
+        "original": "class-a",
+        "reviewed": "class-a"
+      },
+      "id": "CA18",
+      "overwrite": {
+        "eligible": true,
+        "original": "class-b",
+        "reviewed": "class-b"
+      },
+      "separate_ledger": {
+        "eligible": true,
+        "original": "class-a",
+        "reason": "linked confirmed review",
+        "reviewed": "class-a"
+      }
+    }
+  ],
+  "synthetic_cases": 18
+}
