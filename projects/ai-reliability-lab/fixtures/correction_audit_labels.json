@@ -1,0 +1,92 @@
+{
+  "CA01": {
+    "eligible": true,
+    "original": "class-a",
+    "reviewed": "class-b"
+  },
+  "CA02": {
+    "eligible": true,
+    "original": "class-b",
+    "reviewed": "class-b"
+  },
+  "CA03": {
+    "eligible": true,
+    "original": "class-a",
+    "reviewed": "class-a"
+  },
+  "CA04": {
+    "eligible": true,
+    "original": "class-a",
+    "reviewed": "class-b"
+  },
+  "CA05": {
+    "eligible": true,
+    "original": "class-a",
+    "reviewed": "class-a"
+  },
+  "CA06": {
+    "eligible": true,
+    "original": "class-a",
+    "reviewed": "class-b"
+  },
+  "CA07": {
+    "eligible": false,
+    "original": "class-a",
+    "reviewed": null
+  },
+  "CA08": {
+    "eligible": false,
+    "original": "class-a",
+    "reviewed": null
+  },
+  "CA09": {
+    "eligible": false,
+    "original": "class-a",
+    "reviewed": null
+  },
+  "CA10": {
+    "eligible": false,
+    "original": "class-a",
+    "reviewed": null
+  },
+  "CA11": {
+    "eligible": false,
+    "original": "class-a",
+    "reviewed": null
+  },
+  "CA12": {
+    "eligible": false,
+    "original": "class-a",
+    "reviewed": null
+  },
+  "CA13": {
+    "eligible": false,
+    "original": "class-a",
+    "reviewed": null
+  },
+  "CA14": {
+    "eligible": false,
+    "original": "class-a",
+    "reviewed": null
+  },
+  "CA15": {
+    "eligible": false,
+    "original": "class-a",
+    "reviewed": null
+  },
+  "CA16": {
+    "eligible": true,
+    "original": "class-a",
+    "reviewed": "class-b"
+  },
+  "CA17": {
+    "eligible": false,
+    "original": "class-a",
+    "reviewed": null
+  },
+  "CA18": {
+    "eligible": true,
+    "original": "class-a",
+    "reviewed": "class-a"
+  }
+}
