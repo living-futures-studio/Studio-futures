@@ -1,0 +1,492 @@
+[
+  {
+    "id": "CA01",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA01-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": [
+      {
+        "case_id": "CA01",
+        "prediction_id": "CA01-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-b"
+      }
+    ]
+  },
+  {
+    "id": "CA02",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA02-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-b"
+    },
+    "reviews": [
+      {
+        "case_id": "CA02",
+        "prediction_id": "CA02-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-b"
+      }
+    ]
+  },
+  {
+    "id": "CA03",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA03-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": [
+      {
+        "case_id": "CA03",
+        "prediction_id": "CA03-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-a"
+      }
+    ]
+  },
+  {
+    "id": "CA04",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA04-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": [
+      {
+        "case_id": "CA04",
+        "prediction_id": "CA04-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-b"
+      },
+      {
+        "case_id": "CA04",
+        "prediction_id": "CA04-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-b"
+      }
+    ]
+  },
+  {
+    "id": "CA05",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA05-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": [
+      {
+        "case_id": "CA05",
+        "prediction_id": "CA05-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-b"
+      },
+      {
+        "case_id": "CA05",
+        "prediction_id": "CA05-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 5,
+        "received": 6,
+        "revision": 2,
+        "status": "confirmed",
+        "label": "class-a"
+      }
+    ]
+  },
+  {
+    "id": "CA06",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA06-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": [
+      {
+        "case_id": "CA06",
+        "prediction_id": "CA06-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-b"
+      },
+      {
+        "case_id": "CA06",
+        "prediction_id": "CA06-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 11,
+        "received": 12,
+        "revision": 2,
+        "status": "confirmed",
+        "label": "class-a"
+      }
+    ]
+  },
+  {
+    "id": "CA07",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA07-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": []
+  },
+  {
+    "id": "CA08",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA08-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": [
+      {
+        "case_id": "CA08",
+        "prediction_id": "CA08-prediction",
+        "model_version": "v1",
+        "reviewer": "unapproved",
+        "at": 3,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-b"
+      }
+    ]
+  },
+  {
+    "id": "CA09",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA09-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": [
+      {
+        "case_id": "CA09",
+        "prediction_id": "other-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-b"
+      }
+    ]
+  },
+  {
+    "id": "CA10",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA10-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": [
+      {
+        "case_id": "CA10",
+        "prediction_id": "CA10-prediction",
+        "model_version": "v2",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-b"
+      }
+    ]
+  },
+  {
+    "id": "CA11",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA11-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": [
+      {
+        "case_id": "CA11",
+        "prediction_id": "CA11-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 11,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-b"
+      }
+    ]
+  },
+  {
+    "id": "CA12",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA12-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": [
+      {
+        "case_id": "CA12",
+        "prediction_id": "CA12-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 0,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-b"
+      }
+    ]
+  },
+  {
+    "id": "CA13",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA13-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": [
+      {
+        "case_id": "CA13",
+        "prediction_id": "CA13-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-b"
+      },
+      {
+        "case_id": "CA13",
+        "prediction_id": "CA13-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-a"
+      }
+    ]
+  },
+  {
+    "id": "CA14",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA14-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": [
+      {
+        "case_id": "CA14",
+        "prediction_id": "CA14-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-b"
+      },
+      {
+        "case_id": "CA14",
+        "prediction_id": "CA14-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 5,
+        "received": 6,
+        "revision": 2,
+        "status": "withdrawn",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": "CA15",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA15-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": [
+      {
+        "case_id": "CA15",
+        "prediction_id": "CA15-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 4,
+        "revision": 2,
+        "status": "confirmed",
+        "label": "class-b"
+      }
+    ]
+  },
+  {
+    "id": "CA16",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA16-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": [
+      {
+        "case_id": "CA16",
+        "prediction_id": "CA16-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-b"
+      },
+      {
+        "case_id": "unrelated",
+        "prediction_id": "CA16-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 5,
+        "received": 6,
+        "revision": 2,
+        "status": "confirmed",
+        "label": "class-a"
+      }
+    ]
+  },
+  {
+    "id": "CA17",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA17-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": [
+      {
+        "case_id": "CA17",
+        "prediction_id": "CA17-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-b"
+      },
+      {
+        "case_id": "CA17",
+        "prediction_id": "CA17-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 2,
+        "received": 3,
+        "revision": 2,
+        "status": "confirmed",
+        "label": "class-a"
+      }
+    ]
+  },
+  {
+    "id": "CA18",
+    "cutoff": 10,
+    "prediction": {
+      "id": "CA18-prediction",
+      "model_version": "v1",
+      "at": 1,
+      "label": "class-a"
+    },
+    "reviews": [
+      {
+        "case_id": "CA18",
+        "prediction_id": "CA18-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 3,
+        "received": 4,
+        "revision": 1,
+        "status": "confirmed",
+        "label": "class-a"
+      },
+      {
+        "case_id": "CA18",
+        "prediction_id": "CA18-prediction",
+        "model_version": "v1",
+        "reviewer": "reviewer-1",
+        "at": 5,
+        "received": 12,
+        "revision": 2,
+        "status": "confirmed",
+        "label": "class-b"
+      }
+    ]
+  }
+]
