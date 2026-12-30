@@ -1,0 +1,487 @@
+{
+  "cases": 27,
+  "results": [
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG01",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG02",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": false,
+      "id": "DG03",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": false,
+      "id": "DG04",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": false,
+      "id": "DG05",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": false,
+      "id": "DG06",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": false,
+      "id": "DG07",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": false,
+      "id": "DG08",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": false,
+      "id": "DG09",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG10",
+      "reason": "no_value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG11",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG12",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": false,
+      "id": "DG13",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG14",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG15",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": false,
+      "id": "DG16",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG17",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG18",
+      "reason": "no_value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG19",
+      "reason": "invalid_or_zero_denominator_count",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG20",
+      "reason": "missing_period",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG21",
+      "reason": "unknown_source",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": false,
+      "id": "DG22",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG23",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG24",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG25",
+      "reason": "noncanonical_percent",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": false,
+      "id": "DG26",
+      "reason": "value_match",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG27",
+      "reason": "invalid_or_zero_denominator_count",
+      "strategy": "value_only"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG01",
+      "reason": "bound_match",
+      "strategy": "bound"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG02",
+      "reason": "bound_match",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG03",
+      "reason": "aggregation_value_mismatch",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG04",
+      "reason": "aggregation_value_mismatch",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG05",
+      "reason": "context_mismatch",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG06",
+      "reason": "context_mismatch",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG07",
+      "reason": "context_mismatch",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG08",
+      "reason": "context_mismatch",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG09",
+      "reason": "context_mismatch",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG10",
+      "reason": "aggregation_value_mismatch",
+      "strategy": "bound"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG11",
+      "reason": "bound_match",
+      "strategy": "bound"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG12",
+      "reason": "bound_match",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG13",
+      "reason": "unit_mismatch",
+      "strategy": "bound"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG14",
+      "reason": "bound_match",
+      "strategy": "bound"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG15",
+      "reason": "bound_match",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG16",
+      "reason": "aggregation_value_mismatch",
+      "strategy": "bound"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG17",
+      "reason": "bound_match",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG18",
+      "reason": "aggregation_value_mismatch",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG19",
+      "reason": "invalid_or_zero_denominator_count",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG20",
+      "reason": "missing_period",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG21",
+      "reason": "unknown_source",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG22",
+      "reason": "unit_mismatch",
+      "strategy": "bound"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG23",
+      "reason": "bound_match",
+      "strategy": "bound"
+    },
+    {
+      "accepted": true,
+      "expected_supported": true,
+      "id": "DG24",
+      "reason": "bound_match",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG25",
+      "reason": "noncanonical_percent",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG26",
+      "reason": "claim_fields",
+      "strategy": "bound"
+    },
+    {
+      "accepted": false,
+      "expected_supported": false,
+      "id": "DG27",
+      "reason": "invalid_or_zero_denominator_count",
+      "strategy": "bound"
+    }
+  ],
+  "source_rates": {
+    "A": {
+      "mean_period_rate": {
+        "denominator": 2,
+        "denominator_unit": "periods",
+        "percent": "70.00"
+      },
+      "pooled": {
+        "denominator": 30,
+        "denominator_unit": "approach_records",
+        "numerator": 19,
+        "percent": "63.33"
+      }
+    },
+    "B": {
+      "mean_period_rate": {
+        "denominator": 2,
+        "denominator_unit": "periods",
+        "percent": "50.00"
+      },
+      "pooled": {
+        "denominator": 8,
+        "denominator_unit": "approach_records",
+        "numerator": 4,
+        "percent": "50.00"
+      }
+    },
+    "C": {
+      "mean_period_rate": {
+        "denominator": 2,
+        "denominator_unit": "periods",
+        "percent": "50.00"
+      },
+      "pooled": {
+        "denominator": 7,
+        "denominator_unit": "approach_records",
+        "numerator": 4,
+        "percent": "57.14"
+      }
+    },
+    "D": {
+      "invalid": "missing_period"
+    },
+    "E": {
+      "mean_period_rate": {
+        "denominator": 1,
+        "denominator_unit": "periods",
+        "percent": "3.13"
+      },
+      "pooled": {
+        "denominator": 32,
+        "denominator_unit": "approach_records",
+        "numerator": 1,
+        "percent": "3.13"
+      }
+    },
+    "F": {
+      "invalid": "invalid_or_zero_denominator_count"
+    },
+    "G": {
+      "mean_period_rate": {
+        "denominator": 2,
+        "denominator_unit": "periods",
+        "percent": "0.00"
+      },
+      "pooled": {
+        "denominator": 4,
+        "denominator_unit": "approach_records",
+        "numerator": 0,
+        "percent": "0.00"
+      }
+    },
+    "H": {
+      "mean_period_rate": {
+        "denominator": 2,
+        "denominator_unit": "periods",
+        "percent": "100.00"
+      },
+      "pooled": {
+        "denominator": 5,
+        "denominator_unit": "approach_records",
+        "numerator": 5,
+        "percent": "100.00"
+      }
+    },
+    "I": {
+      "invalid": "invalid_or_zero_denominator_count"
+    }
+  },
+  "status": "synthetic_development",
+  "summary": {
+    "bound": {
+      "ineligible_accepted": 0,
+      "ineligible_held": 18,
+      "supported_accepted": 9,
+      "supported_held": 0
+    },
+    "value_only": {
+      "ineligible_accepted": 11,
+      "ineligible_held": 7,
+      "supported_accepted": 9,
+      "supported_held": 0
+    }
+  }
+}
