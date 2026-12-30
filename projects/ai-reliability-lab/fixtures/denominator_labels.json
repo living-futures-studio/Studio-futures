@@ -1,0 +1,137 @@
+[
+  {
+    "id": "DG01",
+    "supported": true,
+    "rationale": "19 of 30 approach records; 63.333...% rounds to 63.33%."
+  },
+  {
+    "id": "DG02",
+    "supported": true,
+    "rationale": "Unweighted mean of 90% and 50% is 70%."
+  },
+  {
+    "id": "DG03",
+    "supported": false,
+    "rationale": "70% is the mean of period rates, not 19/30."
+  },
+  {
+    "id": "DG04",
+    "supported": false,
+    "rationale": "63.33% is pooled; the unweighted mean is 70%."
+  },
+  {
+    "id": "DG05",
+    "supported": false,
+    "rationale": "Approach records are not identified unique animals."
+  },
+  {
+    "id": "DG06",
+    "supported": false,
+    "rationale": "No recorded crossing is an observed outcome, not a counterfactual causal effect."
+  },
+  {
+    "id": "DG07",
+    "supported": false,
+    "rationale": "The source concerns fictional fence approaches, not all regional approaches."
+  },
+  {
+    "id": "DG08",
+    "supported": false,
+    "rationale": "Source covers S1-S2, not S1-S3."
+  },
+  {
+    "id": "DG09",
+    "supported": false,
+    "rationale": "The catalog includes version v2 only; v1 is unverified."
+  },
+  {
+    "id": "DG10",
+    "supported": false,
+    "rationale": "19/30 rounds to 63.33%, not 63.34%."
+  },
+  {
+    "id": "DG11",
+    "supported": true,
+    "rationale": "4/8 pooled observations is 50%."
+  },
+  {
+    "id": "DG12",
+    "supported": true,
+    "rationale": "Mean of 25% and 75% is 50%."
+  },
+  {
+    "id": "DG13",
+    "supported": false,
+    "rationale": "Mean treats two periods equally; an approach-record denominator misstates the weighting."
+  },
+  {
+    "id": "DG14",
+    "supported": true,
+    "rationale": "4/7 pooled observations rounds to 57.14%."
+  },
+  {
+    "id": "DG15",
+    "supported": true,
+    "rationale": "Mean of 0% and 100% is 50%."
+  },
+  {
+    "id": "DG16",
+    "supported": false,
+    "rationale": "The equal-period rate is 50%, but the pooled value is 57.14%."
+  },
+  {
+    "id": "DG17",
+    "supported": true,
+    "rationale": "1/32 is exactly 3.125%, half-up to 3.13%."
+  },
+  {
+    "id": "DG18",
+    "supported": false,
+    "rationale": "The predefined half-up convention yields 3.13%, not 3.12%."
+  },
+  {
+    "id": "DG19",
+    "supported": false,
+    "rationale": "Zero denominator in S1; full-window rate is held, not silently computed from S2 only."
+  },
+  {
+    "id": "DG20",
+    "supported": false,
+    "rationale": "S1 is absent from the record; no complete-window rate can be established."
+  },
+  {
+    "id": "DG21",
+    "supported": false,
+    "rationale": "Unknown source ID; matching a number elsewhere is insufficient."
+  },
+  {
+    "id": "DG22",
+    "supported": false,
+    "rationale": "63.33 is a percentage, not a fraction."
+  },
+  {
+    "id": "DG23",
+    "supported": true,
+    "rationale": "0/4 is a valid zero observed-event rate, not missing data."
+  },
+  {
+    "id": "DG24",
+    "supported": true,
+    "rationale": "Both complete periods show 100% of recorded events with the outcome."
+  },
+  {
+    "id": "DG25",
+    "supported": false,
+    "rationale": "Contract requires exactly two decimal places; hold for formatting correction, not a factual contradiction."
+  },
+  {
+    "id": "DG26",
+    "supported": false,
+    "rationale": "Missing denominator unit makes the structured claim incomplete."
+  },
+  {
+    "id": "DG27",
+    "supported": false,
+    "rationale": "Six outcome records among five eligible records is invalid evidence."
+  }
+]
