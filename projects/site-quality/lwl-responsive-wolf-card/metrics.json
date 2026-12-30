@@ -1,0 +1,76 @@
+{
+  "source_bytes": 232313,
+  "source_sha256": "a01afa65a45dd04cc4fe6de6ea862a7ae6033cf9b5f35c874ed019bea0af5462",
+  "source_dimensions": [
+    1440,
+    962
+  ],
+  "variants": [
+    {
+      "width": 480,
+      "height": 321,
+      "bytes": 71696,
+      "psnr_db": 40.57,
+      "saved_bytes": 160617,
+      "saved_percent": 69.1
+    },
+    {
+      "width": 768,
+      "height": 513,
+      "bytes": 152425,
+      "psnr_db": 42.15,
+      "saved_bytes": 79888,
+      "saved_percent": 34.4
+    }
+  ],
+  "quality_guard_db": 38,
+  "note": "PSNR against resized reference, not subjective visual validation.",
+  "site_version": 25,
+  "site_source_commit": "4e7a8d24161fd0c33f3d79400c26b7eb132fc33a",
+  "observed_at": "2026-12-30",
+  "live_desktop_viewport_css_px": [
+    1363,
+    936
+  ],
+  "live_document_scroll_width_css_px": 1348,
+  "live_rendered_image_css_px": [
+    371.203125,
+    239.484375
+  ],
+  "baseline_image_bytes": 793535,
+  "declared_resource_inventory_including_html_bytes": 1015141,
+  "declared_resource_count_excluding_html": 18,
+  "desktop_browser_candidate_test": "not run",
+  "mobile_browser_test": "not run",
+  "core_web_vitals": "unavailable",
+  "observed_live_http_status": 200,
+  "tests": {
+    "unit_passed": 5,
+    "unit_failed": 0,
+    "compile": "pass",
+    "tag_diff": "pass",
+    "original_fallback_sha": "pass"
+  },
+  "asset_observations": [
+    {
+      "path": "assets/owl.webp",
+      "bytes": 160114
+    },
+    {
+      "path": "assets/finch-w900.webp",
+      "bytes": 31776
+    },
+    {
+      "path": "assets/wolf-snow.jpg",
+      "bytes": 232313
+    },
+    {
+      "path": "assets/fox.webp",
+      "bytes": 187462
+    },
+    {
+      "path": "assets/herd-w1440.webp",
+      "bytes": 181870
+    }
+  ]
+}
