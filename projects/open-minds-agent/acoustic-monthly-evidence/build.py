@@ -13,12 +13,36 @@ MONTHS = {f"{y}-{m:02d}" for y in (2023, 2024) for m in range(1, 13)}
 DESCRIPTIONS = {"Q5": "quieter conditions (5th percentile)", "Q50": "typical conditions (median)", "Q95": "louder conditions (95th percentile)"}
 
 
+# Fixed contract for this historical extract only; a different source or
+# measurement definition requires a separately reviewed module. The DFO
+# interim objective uses weekly statistics, not these monthly summaries.
+EXPECTED_METADATA = {'source': 'Burnham, R., Vagle, S. (2026). Passive acoustic data to characterize and monitor the '
+           'soundscape of the Salish Sea. Canadian Data Report of Fisheries and Aquatic Sciences '
+           '1483, Appendix Table 1a.',
+ 'url': 'https://publications.gc.ca/collections/collection_2026/mpo-dfo/fs97-13/Fs97-13-1483-eng.pdf',
+ 'license': 'Open Government Licence; copyright His Majesty the King in Right of Canada, '
+            'represented by the Minister of Fisheries and Oceans, 2026 (report p. ii). Adapted '
+            'subset; not endorsed.',
+ 'station': 'Swiftsure Bank',
+ 'unit': 'dB (SPL, as reported in Table 1a)',
+ 'bands': [{'id': 'broadband', 'label': 'Broadband', 'hz': '10–100,000 Hz'},
+           {'id': 'echolocation',
+            'label': 'Echolocation frequency range',
+            'hz': '15,000–100,000 Hz'},
+           {'id': 'communication',
+            'label': 'Communication frequency range',
+            'hz': '500–15,000 Hz'}],
+ 'percentiles': ['Q5', 'Q50', 'Q95']}
+
+def validate_metadata(data):
+    for field, expected in EXPECTED_METADATA.items():
+        if data.get(field) != expected:
+            raise ValueError(f"Unreviewed source metadata: {field}")
+
+
 def load(path=ROOT / "data.json"):
     data = json.loads(path.read_text())
-    if [b["id"] for b in data["bands"]] != ["broadband", "echolocation", "communication"]:
-        raise ValueError("Unexpected band order")
-    if data["percentiles"] != ["Q5", "Q50", "Q95"]:
-        raise ValueError("Unexpected percentile order")
+    validate_metadata(data)
     data["index"] = {}
     for row in data["rows"]:
         month = row["month"]
