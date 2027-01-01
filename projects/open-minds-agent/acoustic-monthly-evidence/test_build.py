@@ -35,6 +35,18 @@ class AcousticTest(unittest.TestCase):
         self.changed(lambda d:d["rows"].append(d["rows"][0]))
     def test_bad_band_order(self):
         self.changed(lambda d:d["bands"].reverse())
+    def test_wrong_station(self):
+        self.changed(lambda d:d.update(station="Another station"))
+    def test_wrong_unit(self):
+        self.changed(lambda d:d.update(unit="dB(A)"))
+    def test_wrong_frequency_band(self):
+        self.changed(lambda d:d["bands"][1].update(hz="500–15,000 Hz"))
+    def test_misleading_band_label(self):
+        self.changed(lambda d:d["bands"][2].update(label="Confirmed whale calls"))
+    def test_wrong_source_link(self):
+        self.changed(lambda d:d.update(url="https://example.org/other"))
+    def test_missing_rights(self):
+        self.changed(lambda d:d.update(license="Unknown"))
     def test_bad_number(self):
         self.changed(lambda d:d["rows"][0]["values"].__setitem__(0,"NaN"))
     def test_percentile_order(self):
