@@ -31,3 +31,40 @@ Cross-check: [DFO's interim objective](https://www.pac.dfo-mpo.gc.ca/fm-gp/mamma
 Approve this revision for integration only after independently checking the source rows. The site source checkout failed, so do not add a new page or replace the live exhibit. On restored access, reconcile current exhibit, integrate as a narrow optional comparison, preserve its credited images and existing interactions. Verify exact latest source, test 320/390/1280px and iPhone Safari including opening views, scrolling, keyboard focus, readable tables and links. Verify no live animal positions or causal claims, capture before/after resource and responsiveness evidence, then show staged exact revision for separate publication approval. Rollback: omit/revert only the module integration and confirm original exhibit navigation, source links and existing controls. No public or private Site deployment was performed for this module.
 
 A proposed AI contribution (not an existing collaboration): domain partners can adjudicate extracted station/date/band/statistic/unit tuples against the original table; require exact match and abstention for missing rows or incompatible windows, explicitly evaluate column/period swaps and false policy conclusions. Do not assume AI adds value until compared against a deterministic extractor.
+
+## 2027-01-01: fail closed on altered measurement metadata
+
+Hypothesis: strict, source-specific metadata validation will prevent plausible-looking
+charts from presenting the wrong measurement definition. The unchanged builder
+accepted all six synthetic metadata mutations (station, unit, frequency band,
+misleading call-detection label, source URL, rights) although the numeric rows
+were unchanged. This was a software test using intentionally altered copies,
+not new observations or model results.
+
+The loader now rejects metadata outside the fixed, previously extracted Table 1a
+contract before formatting any comparison. The frequency ranges, percentiles,
+weekly reference year and non-biological status of the objective were
+rechecked against DFO's [official interim objective](https://www.pac.dfo-mpo.gc.ca/fm-gp/mammals-mammiferes/whales-baleines/srkw-interim-noise-bruit-temporaire-ers-eng.html)
+on Jan 1. The original report PDF was not retrievable through today's search
+tool; the existing numerical extraction has not been independently re-audited
+today. This contract detects mismatched metadata, **not** a plausible incorrect
+numeric transcription or a false source assertion with matching strings.
+A new station, timescale, or report requires deliberately reviewed provenance
+and a revised module, not a relabelled data file.
+
+Observed local checks:
+- Original baseline: 11 tests passed; 6/6 intentionally inconsistent metadata
+  variants accepted. Updated: 17 tests passed, including rejection of all six.
+- `python build.py && python -m unittest -v` and `node --check browser-check.cjs`
+  passed. Generated HTML and brief SHA-256 were identical before/after:
+  `5751fdcd54011f1398989032dfd94c05718b8d2f75d7b34ff87a171142992aae`
+  and `0876fe8696835499bb24b32aa8d436833304cbffee9f45f444b25ca0b1423b9c`.
+- `node browser-check.cjs` failed at Chromium launch (binary unavailable).
+  Mobile widths, Safari/real device, keyboard, assistive technology, and live
+  integration/performance remain unverified. No changes to generated exhibit
+  UI, data, imagery, source links, or release authorization.
+
+Acceptance: all six malformed copies fail closed; all 11 prior checks pass;
+generated artifacts remain byte-identical. Next: independently check the
+original source cells and then exercise the existing browser QA harness before
+any integration. The patch is AI-assisted; no expert review claimed.
