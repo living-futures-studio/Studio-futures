@@ -1,0 +1,16 @@
+{
+  "observedAt": "2027-01-01",
+  "site": "https://reviewwindow.org/",
+  "savedVersion": 66,
+  "savedSourceCommit": "c55b47a1831cfe84dd13c7f330a97d0763c17dad",
+  "sourceAccess": "checkout blocked by TLS certificate validation; public representation only",
+  "size": [623, 414],
+  "assets": {
+    "work.webp": {"bytes": 77958, "sha256": "42412f187c1329cfd3bea17fcd15d0ad9a96191193be6b26ff779e9e60e3f162"},
+    "power.webp": {"bytes": 72582, "sha256": "820d37f6eaf7ddb63994fc47a050028bcfcd6f750654744ca8787811fdf17be3"},
+    "privacy.webp": {"bytes": 59230, "sha256": "b3f4efcf29af7cfe750c9a7e652958a0f7cf2a436d4c62fb7e0a3ffac32ca4f8"},
+    "security.webp": {"bytes": 66534, "sha256": "8575c13d5e5634e7ce65dfa10a9328dda14240b097f9085f2707aaeb8e4a741d"},
+    "control.webp": {"bytes": 66300, "sha256": "1debac3d7fb1e1e8c877cd5692ed841a862e77e8d8d9be87b553cf84cc19ef0d"},
+    "agi.webp": {"bytes": 66662, "sha256": "728643652f64cef93ebebf7cf4325db4225e0353e3b8b4c5ae0cc0f999f160a1"}
+  }
+}
